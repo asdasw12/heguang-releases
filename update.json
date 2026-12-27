@@ -1,16 +1,16 @@
 {
-  "latestVersion": "5.1.11",
-  "latestVersionCode": 329,
+  "latestVersion": "5.1.12",
+  "latestVersionCode": 330,
   "minVersionCode": 1,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.11/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.11.APK",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.12/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.12.APK",
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.11/heguang-android-v5.1.11.apk"
+    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.12/heguang-android-v5.1.12.apk"
   ],
-  "apkFileName": "和光安卓-v5.1.11.APK",
-  "changelog": "1. 彻底修复华为鸿蒙（HarmonyOS / 鸿蒙 NEXT 卓易通 DroiTong / 出境易容器）高刷帧率无法解锁至屏幕最高帧率（90/120/144Hz）的问题：\n   - 新增 HarmonyOS / 卓易通环境自动识别，在清单声明应用级最高刷新率与高帧率能力，并绕过纯软件 60Hz 上限；\n   - 升级原生 `GameBoost` 刷新率锁与游戏页内核：针对华为与卓易通容器自动选取屏幕支持的最高刷新率 `Display.Mode` 并注入帧率提示，同时保留天玑 9300/9400 平台的 `shouldSkipRefreshRateVote()` 防黑屏护栏。\n2. 落地全端《每版动态轮转签名与多态加解密防通破架构》核心安全能力（100% 兼容旧版本）：\n   - 新增 `hg-polymorph` 多态加解密核心（支持 ChaCha20-Poly1305 / AES-256-GCM / SM4-GCM 三套件与 Feistel / Affine / Permute 三级级联变换）及 `hg-pack-cli` 构建工具；\n   - Android 启动壳与资源保险箱升级为 `HGB4` + `SPV2` 动态多态格式，改为原生读取 APK 签名块 SHA-256 与运行期反掩码资产路径，彻底移除明文固定资产路径（`m.idx` / `sp.bin`）并植入高熵诱饵文件，同时完整保留 `HGB3/HGB2/SPV1` 与原有外层 Release 签名证书以支持旧版本无感覆盖升级；\n   - 升级 `heguang-vm` 编译期内部 ISA 随机化与 `yqpack-core` v3 多态分段封装（兼容旧版 `v1/v2` 与旧版密钥）。\n3. iOS 同步升级至 `v3.4.5 (240)`，接入全端多态防通破公共内核并保持旧版完全兼容。\n4. 本次为非强制可选更新，所有旧版本（含 `v5.1.10` 及之前版本）继续正常使用，无强制升级门槛。",
-  "apkSize": 27093060,
-  "sha256": "1631ae3f53426f2b9a6e7a311d0345cd957dc9924d01130887bef583c0462227",
-  "generatedAt": "2026-12-27T16:51:13Z",
+  "apkFileName": "和光安卓-v5.1.12.APK",
+  "changelog": "1. 紧急修复 v5.1.11 在部分构建中因 HGB4 多态容器随机字段序（`field_order = 3/4/5`）触发 `apk cert mismatch` 导致启动闪退的问题：\n   - 修复 `libhg_boot.so` 中 `decrypt_shell_payload` 对 8 字节魔数固定偏移 `[32..40]` 的误判，完整支持全部 6 种随机字段序与大小端组合；\n   - 收窄 Native 层 `/proc/self/maps` 自身 APK 定位规则仅匹配 `com.xyzw`，杜绝误读 WebView/OEM 宿主 APK 证书；\n   - 新增打包后真实签名 APK 的 HGB4 + SPV2 原生端到端解密自检门禁，确保每一版安装包在发布前通过真机同源解密校验。\n2. 完整包含 v5.1.11 的华为鸿蒙（HarmonyOS / 卓易通）最高帧率解锁与全端动态多态防通破架构升级。\n3. 本次为非强制可选更新（`minVersionCode = 1`），沿用原正式版签名证书直接覆盖安装不丢数据，所有旧版本继续正常使用。",
+  "apkSize": 27088964,
+  "sha256": "11de02df371843090136fa33c5839a9d3e8b523f00b718dd130df4a0a5b7c15e",
+  "generatedAt": "2026-12-27T17:10:05Z",
   "iosLatestVersion": "3.4.4",
   "iosLatestVersionCode": 239,
   "iosFileName": "和光ios-v3.4.4.ipa",

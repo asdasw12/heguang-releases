@@ -1,0 +1,18 @@
+{
+  "latestVersion": "5.1.9",
+  "latestVersionCode": 327,
+  "minVersionCode": 327,
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.9/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.9.APK",
+  "fallbackDownloadUrls": [
+    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.9/heguang-android-v5.1.9.apk"
+  ],
+  "apkFileName": "和光安卓-v5.1.9.APK",
+  "changelog": "1. 彻底修复盐场锁头/蟠桃锁头激活报错「激活失败」：升级安卓原生网络代理（`GameRuntimeBridge` / `GameWebViewPort` / `ScriptPreloader`）完整支持二进制响应（`application/octet-stream` 等通过 Base64 无损透传为 `ArrayBuffer`/`Blob`），并在客户端发往网关请求自动携带 `X-Hg-Bin-Safe: 1`；同时已在服务端 Nginx 兼容老版本降级 JSON，新旧版本均立即可用。\n2. 全面解除 iOS 端单开多开与群控窗口数量上限及建议数量弹窗限制，支持按需任意多开。\n3. 重构自动更新下载通道（零卡密服务器安装包流量）：切换至公开 Gitee 仓库主链 + 公开 GitHub Releases 备用镜像双源自动切换，彻底消除私有仓库 API v5 令牌 `HTTP 429` 限流；优化下载引擎对 `foruda.gitee.com` 返回 `200 OK` 时无条件原地复用连接单流直下（杜绝中止 200 响应再二次 GET 触发 WAF 限流），保留 `Retry-After` 退避重试与 SHA-256 完整性校验。\n4. 延续天玑 9300/9400 及高危 Mali 机型 `:task` 子进程隔离与默认色域锁定防黑屏优化。",
+  "apkSize": 27019218,
+  "sha256": "034d2ebf6abff687587c704c59d786b534629ae409c14d4fac01c7e29e2adab8",
+  "generatedAt": "2026-12-27T10:20:05Z",
+  "iosLatestVersion": "3.4.4",
+  "iosLatestVersionCode": 238,
+  "iosFileName": "和光ios-v3.4.4.ipa",
+  "iosGeneratedAt": "2026-12-27T10:20:05Z"
+}

@@ -1,14 +1,14 @@
 {
-  "latestVersionCode": 190,
-  "fileName": "和光-pc-v1.9.9.exe",
-  "generatedAt": "2026-12-27T11:57:15Z",
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v1.9.9/%E5%92%8C%E5%85%89-pc-v1.9.9.exe",
-  "fileSize": 15419784,
+  "latestVersion": "2.0.0",
+  "latestVersionCode": 191,
   "minVersionCode": 0,
-  "changelog": "1. 彻底修复雪碧系列脚本（盐场助手完整版/稳定版、蟠桃稳定版/锁头、雪碧任务助手）与岚山 4.8.3 脚本在本地导入及市场加载时悬浮图标偶发不显示的问题：\n   - 将雪碧授权域名 `xyzw-platform.pages.dev` 纳入游戏页 `connect-src` CSP 与脚本授权强抗抖动清单；\n   - 升级 `/gm-xhr` DNS 与重试引擎：针对 Cloudflare Pages 多节点抖动与国内 IPv6 黑洞，自动剔除非公网及不可达 IPv6 并在重试跳按序轮换健康公网 IPv4（如从超时节点瞬间切至可用节点）；\n   - 将 `xyzw-platform.pages.dev`、`xyzwttkx.top` 与岚山 `47.108.20.10/api/device-auth/` 统一升级为 3 跳紧预算快重试，扩展瞬态重试码至 `408/429/500/502/503/504/520..524` 并自动恢复空体 `200 OK` 与 HTML 劫持响应。\n2. 补齐 `/gm-xhr` 抗抖动与 IPv4 轮换自动化单元测试，并纳入云端打包门禁。",
-  "latestVersion": "1.9.9",
-  "sha256": "9794f5ee8ebd5dd9dd9ff2d3ee98053ec8176c72d26abbe3d77b45c9b55a3858",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v2.0.0/%E5%92%8C%E5%85%89-pc-v2.0.0.exe",
+  "fileName": "和光-pc-v2.0.0.exe",
+  "changelog": "1. 全面修复独立窗口（弹出小窗）等比缩放与跨屏 DPI 异常问题：\r\n   - 弹出独立游戏窗口新增 Win32 `WM_SIZING` 拖拽纵横比锁定与非客户区尺寸精确扣减，拖拽任意边框/四角均严格保持 9:16 比例且不出现黑边或画面挤压；\r\n   - 修复多显示器不同缩放率（跨屏 DPI 切换）及“最大化/还原/停靠回主窗”时的窗口尺寸漂移、覆盖层对齐偏移与渲染缩放异常。\r\n2. 彻底修复 PC 自动更新数字签名校验失败与错误提示链路问题，并上线两级 PKI 双轨验签架构：\r\n   - 修复 CDN 缓存命中旧版更新清单问题（新增防缓存时间戳参数与双源取最新版本裁决），下载完成后立即刷新 100% 进度再校验，校验异常自动写入 `update-verify.log` 并准确展示目标版本号与失败详情；\r\n   - 客户端内置两级 PKI 验签引擎（`Heguang Root CA -> PC Sub-CA -> 每版短效叶证书`），同时完整保留旧版固定证书双轨兼容。\r\n3. 升级资源包为 `HGP4` 每版动态多态按需解密格式（支持 `HGP1/2/3` 向后兼容），移除启动整包常驻内存，按需解密并立即擦除临时明文，显著降低内存 Dump 风险。\r\n4. 重要兼容说明：本次 `v2.0.0` 为**桥接兼容版**（非强制更新，`minVersionCode = 0`），沿用既有长期代码签名证书签发，`v1.9.3 ~ v1.9.9` 旧版可直接无感自动更新且旧版可继续正常运行。\r\n",
+  "fileSize": 16247864,
+  "sha256": "2857fa18efe1e9d77c6ae4c3fa6711a7c776ca0e66ee33f235ef9a78564e40d2",
+  "generatedAt": "2026-12-27T17:02:00Z",
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v1.9.9/heguang-pc-v1.9.9.exe"
+    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.0.0/-pc-v2.0.0.exe"
   ]
 }

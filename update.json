@@ -1,16 +1,16 @@
 {
-  "latestVersion": "5.1.10",
-  "latestVersionCode": 328,
-  "minVersionCode": 327,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.10/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.10.APK",
+  "latestVersion": "5.1.11",
+  "latestVersionCode": 329,
+  "minVersionCode": 1,
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.11/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.11.APK",
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.10/heguang-android-v5.1.10.apk"
+    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.11/heguang-android-v5.1.11.apk"
   ],
-  "apkFileName": "和光安卓-v5.1.10.APK",
-  "changelog": "1. 彻底修复雪碧系列脚本（盐场助手完整版/稳定版、蟠桃稳定版/锁头、雪碧任务助手）与岚山 4.8.3 脚本在本地导入及脚本市场加载时偶发不显示悬浮图标的问题：\n   - 全端（Rust 出站白名单 + Android/iOS CSP 与 JS 快放行）内置放行雪碧授权域名 `xyzw-platform.pages.dev`，彻底消除首次导入/加载时弹出联网确认窗阻塞超时或后台静默失败；\n   - 升级 Android / iOS 脚本授权网络抗抖动引擎：修复第 3 跳直连无代理切换缺陷（`attempt >= 1` 持续直连绕过异常 WiFi 代理），将 `xyzw-platform.pages.dev`、`xyzwttkx.top` 与岚山 `47.108.20.10/api/device-auth/` 统一纳入 3 跳紧预算重试，扩展重试码至 `408/429/500/502/503/504/520..524` 并自动恢复空体 `200 OK` 与 HTML 劫持响应；\n   - Android `safeGmDns` 新增 Cloudflare 多 IPv4 按跳轮换与不可达 IPv6 黑洞剔除，重试时自动合并 DoH 记录切至可用边缘节点；\n   - 修复 Android / iOS 在脚本市场或本地导入页（游戏页处于不可见/停泊状态）新启用或覆盖导入脚本时立即离屏热注入导致的定时器节流与 10 秒鉴权超时问题：改为切回可见游戏页后立即前台热注入，并将 Android 启动后注入统一为 `document-end + document-idle` 串行队列（补齐完整预加载等待预算），全屏悬浮球收纳补刷梯队延长至 `12s`。\n2. 新增全端《每版动态轮转签名与多态加解密防通破架构设计方案》至 `docs/` 目录供后续本地演进参考。",
-  "apkSize": 27019218,
-  "sha256": "874991582e64a3125c4424e7e33ded2c546c65a122c96b98080be61127228eb7",
-  "generatedAt": "2026-12-27T11:45:22Z",
+  "apkFileName": "和光安卓-v5.1.11.APK",
+  "changelog": "1. 彻底修复华为鸿蒙（HarmonyOS / 鸿蒙 NEXT 卓易通 DroiTong / 出境易容器）高刷帧率无法解锁至屏幕最高帧率（90/120/144Hz）的问题：\n   - 新增 HarmonyOS / 卓易通环境自动识别，在清单声明应用级最高刷新率与高帧率能力，并绕过纯软件 60Hz 上限；\n   - 升级原生 `GameBoost` 刷新率锁与游戏页内核：针对华为与卓易通容器自动选取屏幕支持的最高刷新率 `Display.Mode` 并注入帧率提示，同时保留天玑 9300/9400 平台的 `shouldSkipRefreshRateVote()` 防黑屏护栏。\n2. 落地全端《每版动态轮转签名与多态加解密防通破架构》核心安全能力（100% 兼容旧版本）：\n   - 新增 `hg-polymorph` 多态加解密核心（支持 ChaCha20-Poly1305 / AES-256-GCM / SM4-GCM 三套件与 Feistel / Affine / Permute 三级级联变换）及 `hg-pack-cli` 构建工具；\n   - Android 启动壳与资源保险箱升级为 `HGB4` + `SPV2` 动态多态格式，改为原生读取 APK 签名块 SHA-256 与运行期反掩码资产路径，彻底移除明文固定资产路径（`m.idx` / `sp.bin`）并植入高熵诱饵文件，同时完整保留 `HGB3/HGB2/SPV1` 与原有外层 Release 签名证书以支持旧版本无感覆盖升级；\n   - 升级 `heguang-vm` 编译期内部 ISA 随机化与 `yqpack-core` v3 多态分段封装（兼容旧版 `v1/v2` 与旧版密钥）。\n3. iOS 同步升级至 `v3.4.5 (240)`，接入全端多态防通破公共内核并保持旧版完全兼容。\n4. 本次为非强制可选更新，所有旧版本（含 `v5.1.10` 及之前版本）继续正常使用，无强制升级门槛。",
+  "apkSize": 27093060,
+  "sha256": "1631ae3f53426f2b9a6e7a311d0345cd957dc9924d01130887bef583c0462227",
+  "generatedAt": "2026-12-27T16:51:13Z",
   "iosLatestVersion": "3.4.4",
   "iosLatestVersionCode": 239,
   "iosFileName": "和光ios-v3.4.4.ipa",

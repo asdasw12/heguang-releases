@@ -1,16 +1,16 @@
 {
-  "latestVersion": "5.1.12",
-  "latestVersionCode": 330,
+  "latestVersion": "5.1.13",
+  "latestVersionCode": 331,
   "minVersionCode": 1,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.12/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.12.APK",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.13/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.13.APK",
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.12/heguang-android-v5.1.12.apk"
+    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.13/heguang-android-v5.1.13.apk"
   ],
-  "apkFileName": "和光安卓-v5.1.12.APK",
-  "changelog": "1. 紧急修复 v5.1.11 在部分构建中因 HGB4 多态容器随机字段序（`field_order = 3/4/5`）触发 `apk cert mismatch` 导致启动闪退的问题：\n   - 修复 `libhg_boot.so` 中 `decrypt_shell_payload` 对 8 字节魔数固定偏移 `[32..40]` 的误判，完整支持全部 6 种随机字段序与大小端组合；\n   - 收窄 Native 层 `/proc/self/maps` 自身 APK 定位规则仅匹配 `com.xyzw`，杜绝误读 WebView/OEM 宿主 APK 证书；\n   - 新增打包后真实签名 APK 的 HGB4 + SPV2 原生端到端解密自检门禁，确保每一版安装包在发布前通过真机同源解密校验。\n2. 完整包含 v5.1.11 的华为鸿蒙（HarmonyOS / 卓易通）最高帧率解锁与全端动态多态防通破架构升级。\n3. 本次为非强制可选更新（`minVersionCode = 1`），沿用原正式版签名证书直接覆盖安装不丢数据，所有旧版本继续正常使用。",
-  "apkSize": 27088964,
-  "sha256": "11de02df371843090136fa33c5839a9d3e8b523f00b718dd130df4a0a5b7c15e",
-  "generatedAt": "2026-12-27T17:10:05Z",
+  "apkFileName": "和光安卓-v5.1.13.APK",
+  "changelog": "1. 华为三系（老鸿蒙 EMUI / 纯血鸿蒙容器 / 卓易通）高刷深度优化，突破 85~90Hz 软降档墙：\n   - 细分 `HuaweiRuntimeKind`（老鸿蒙 / 纯血鸿蒙容器 / 卓易通），对华为高刷目标将 `SurfaceControl.Transaction.setFrameRate` 由 `DEFAULT` 软建议升级为 `EXACT`（API 34+）/ `FIXED_SOURCE` + `CHANGE_FRAME_RATE_ALWAYS`，并启用 `FRAME_RATE_SELECTION_STRATEGY_OVERRIDE_CHILDREN` 覆盖 WebView 内部子合成层投票；\n   - 递归向 WebView 内部子 `SurfaceView` 投递高刷票，并在关闭控制台/关闭弹层时即时重申，新增前台可见期 4 秒轻量 LTPO 投票续期（零重排、零闪屏，天玑高危机型保持免投票保护）；\n   - 新增标准 Android 12+ `game_mode_config.xml` 性能游戏模式声明。\n2. 全端 `document-start` 真 DPR 封顶（3.0x–3.5x 高分屏在引擎建画布前即封顶 2.0x，开启超清模式可即时还原），大幅压低华为 1.5K 屏与 iPhone Pro 3x 屏 GPU 填充压力，助力稳跑 120 FPS；开发者日志 `[帧率]` 新增最短帧间隔、DPR 与原生高刷通道诊断。\n3. iOS 三渠道（TestFlight / 自签 / 巨魔免签）ProMotion 120Hz 深度解锁：\n   - 新增极轻量前景 120Hz `CADisplayLink` ProMotion 锚点（解决松手后 CoreAnimation 回落 80/60Hz，支持低电量与温控自适应，退后台立即暂停，零 iOS 15+ 硬链接符号）；\n   - WebKit 60Hz 限帧解锁覆盖 iOS 14–26 全部特性表（`_features` / `_experimentalFeatures` / `_internalDebugFeatures`），非 TF 渠道额外解除 rAF 节流，自签渠道自动告警重签剥离 `CADisableMinimumFrameDurationOnPhone`；\n   - iOS 云端打包默认优先使用 Apple Silicon Mac 设备（`macos-15`）。\n4. 本次为非强制可选更新（`minVersionCode = 1`），沿用原正式版签名证书，兼容所有旧版本。",
+  "apkSize": 26794108,
+  "sha256": "0e25681b96db10b3637eb547acc27c8749b115942d5b943ee1a51ec3ef8f3a45",
+  "generatedAt": "2026-12-27T22:03:48Z",
   "iosLatestVersion": "3.4.4",
   "iosLatestVersionCode": 242,
   "iosFileName": "和光ios-v3.4.4.ipa",

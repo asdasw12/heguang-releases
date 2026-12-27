@@ -1,14 +1,14 @@
 {
-  "latestVersion": "1.9.8",
-  "latestVersionCode": 189,
+  "latestVersionCode": 190,
+  "fileName": "和光-pc-v1.9.9.exe",
+  "generatedAt": "2026-12-27T11:57:15Z",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v1.9.9/%E5%92%8C%E5%85%89-pc-v1.9.9.exe",
+  "fileSize": 15419784,
   "minVersionCode": 0,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v1.9.8/%E5%92%8C%E5%85%89-pc-v1.9.8.exe",
+  "changelog": "1. 彻底修复雪碧系列脚本（盐场助手完整版/稳定版、蟠桃稳定版/锁头、雪碧任务助手）与岚山 4.8.3 脚本在本地导入及市场加载时悬浮图标偶发不显示的问题：\n   - 将雪碧授权域名 `xyzw-platform.pages.dev` 纳入游戏页 `connect-src` CSP 与脚本授权强抗抖动清单；\n   - 升级 `/gm-xhr` DNS 与重试引擎：针对 Cloudflare Pages 多节点抖动与国内 IPv6 黑洞，自动剔除非公网及不可达 IPv6 并在重试跳按序轮换健康公网 IPv4（如从超时节点瞬间切至可用节点）；\n   - 将 `xyzw-platform.pages.dev`、`xyzwttkx.top` 与岚山 `47.108.20.10/api/device-auth/` 统一升级为 3 跳紧预算快重试，扩展瞬态重试码至 `408/429/500/502/503/504/520..524` 并自动恢复空体 `200 OK` 与 HTML 劫持响应。\n2. 补齐 `/gm-xhr` 抗抖动与 IPv4 轮换自动化单元测试，并纳入云端打包门禁。",
+  "latestVersion": "1.9.9",
+  "sha256": "9794f5ee8ebd5dd9dd9ff2d3ee98053ec8176c72d26abbe3d77b45c9b55a3858",
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v1.9.8/heguang-pc-v1.9.8.exe"
-  ],
-  "fileName": "和光-pc-v1.9.8.exe",
-  "changelog": "1. 彻底修复桌面端自动更新下载时在 Gitee CDN（foruda.gitee.com）触发 HTTP 429 限流的问题：当服务端忽略 Range 探针返回 200 OK 时无条件原地复用首包连接直写落盘，杜绝中止流与二次 GET；移除多余的 Cache-Control: no-cache 头，并新增 Retry-After 退避重试。\n2. 升级桌面端自动更新为公开 Gitee + 公开 GitHub Releases 双源容灾（含备用清单 pc-update.json 与 fallbackDownloadUrls 自动切换），并补齐发布清单 SHA-256 完整性校验，下载验签通过后支持静默自动安装与重启新版。\n3. 接入阿里云服务器远程摘要代码签名机制（仅传输 32 字节 PE Authenticode SHA-256 摘要，零大文件上传流量，私钥严格留存服务器），内置新旧双证书指纹平滑过渡，彻底告别打包强依赖单台本机签名证书的限制。",
-  "fileSize": 15414136,
-  "sha256": "d6da82d014889a0c1cf1ac325a21c17cf79b715b0c5a90b7207041ce883c9190",
-  "generatedAt": "2026-12-27T10:42:50Z"
+    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v1.9.9/heguang-pc-v1.9.9.exe"
+  ]
 }

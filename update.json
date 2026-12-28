@@ -1,16 +1,16 @@
 {
-  "latestVersion": "5.1.13",
-  "latestVersionCode": 331,
+  "latestVersion": "5.1.14",
+  "latestVersionCode": 332,
   "minVersionCode": 1,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.13/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.13.APK",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.14/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.14.APK",
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.13/heguang-android-v5.1.13.apk"
+    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.14/heguang-android-v5.1.14.apk"
   ],
-  "apkFileName": "和光安卓-v5.1.13.APK",
-  "changelog": "1. 华为三系（老鸿蒙 EMUI / 纯血鸿蒙容器 / 卓易通）高刷深度优化，突破 85~90Hz 软降档墙：\n   - 细分 `HuaweiRuntimeKind`（老鸿蒙 / 纯血鸿蒙容器 / 卓易通），对华为高刷目标将 `SurfaceControl.Transaction.setFrameRate` 由 `DEFAULT` 软建议升级为 `EXACT`（API 34+）/ `FIXED_SOURCE` + `CHANGE_FRAME_RATE_ALWAYS`，并启用 `FRAME_RATE_SELECTION_STRATEGY_OVERRIDE_CHILDREN` 覆盖 WebView 内部子合成层投票；\n   - 递归向 WebView 内部子 `SurfaceView` 投递高刷票，并在关闭控制台/关闭弹层时即时重申，新增前台可见期 4 秒轻量 LTPO 投票续期（零重排、零闪屏，天玑高危机型保持免投票保护）；\n   - 新增标准 Android 12+ `game_mode_config.xml` 性能游戏模式声明。\n2. 全端 `document-start` 真 DPR 封顶（3.0x–3.5x 高分屏在引擎建画布前即封顶 2.0x，开启超清模式可即时还原），大幅压低华为 1.5K 屏与 iPhone Pro 3x 屏 GPU 填充压力，助力稳跑 120 FPS；开发者日志 `[帧率]` 新增最短帧间隔、DPR 与原生高刷通道诊断。\n3. iOS 三渠道（TestFlight / 自签 / 巨魔免签）ProMotion 120Hz 深度解锁：\n   - 新增极轻量前景 120Hz `CADisplayLink` ProMotion 锚点（解决松手后 CoreAnimation 回落 80/60Hz，支持低电量与温控自适应，退后台立即暂停，零 iOS 15+ 硬链接符号）；\n   - WebKit 60Hz 限帧解锁覆盖 iOS 14–26 全部特性表（`_features` / `_experimentalFeatures` / `_internalDebugFeatures`），非 TF 渠道额外解除 rAF 节流，自签渠道自动告警重签剥离 `CADisableMinimumFrameDurationOnPhone`；\n   - iOS 云端打包默认优先使用 Apple Silicon Mac 设备（`macos-15`）。\n4. 本次为非强制可选更新（`minVersionCode = 1`），沿用原正式版签名证书，兼容所有旧版本。",
-  "apkSize": 26794108,
-  "sha256": "0e25681b96db10b3637eb547acc27c8749b115942d5b943ee1a51ec3ef8f3a45",
-  "generatedAt": "2026-12-27T22:03:48Z",
+  "apkFileName": "和光安卓-v5.1.14.APK",
+  "changelog": "1. 根治一加 12（ColorOS 15 / Android 15 ARR）、华为/荣耀（API 36 智能刷新率 90Hz/120Hz）与多厂商 LTPO 高刷机型无触摸时掉回 60Hz（16.5~16.7ms）并误报 165Hz 的问题：\n   - 刷新率探测优先以当前分辨率真实 `Display.Mode` 为准，禁止异常系统设置或跨分辨率模式把 120Hz 屏幕虚高成 165Hz；API 34+ 刷新率下限保护在 `min(target, 90Hz)`（上限与 `preferredDisplayModeId` 仍优先锁 `120Hz`），既杜绝跌回 60Hz 又兼容华为/荣耀智能刷新率 90Hz 策略封顶；\n   - 修复 `TYPE_APPLICATION_PANEL` 游戏子窗口在 `wm.addView` 挂载前投票失效的时序缺陷，改为挂载瞬间 + 280ms / 950ms + 焦点恢复补投高刷票；\n   - 将 `FIXED_SOURCE`（华为 90Hz 封顶态自动避开 `EXACT(120)` 拒票）+ `CHANGE_FRAME_RATE_ALWAYS + OVERRIDE_CHILDREN + Android 15/16 FRAME_RATE_CATEGORY_HIGH` 及前台 2 秒零闪屏 LTPO 投票续期推广至全安卓非天玑高刷机型（天玑 9300/9400 保持免投票防黑屏保护）。\n2. 根治 iOS 与安卓全端 165/200Hz 单帧抖动误判及加载期无故重启主循环卡顿：\n   - rAF 与 Choreographer 探测改用排序后 P25 下四分位与中位数，宿主已回报真实高刷（如 iOS 120Hz、一加 120Hz）时直接锁定硬件档位，杜绝单帧 5ms 抖动误报 200Hz 反复重启 Cocos 主循环；\n   - `当前帧率` 升级为 1 秒实时滑动窗口统计并新增帧间隔中位数诊断；防 30 帧回锁自愈仅在进游戏稳定后且连续 2 轮真掉帧才触发，消除进图瞬间顿挫；\n   - iOS ProMotion 120Hz 锚点切换后即时向游戏页同步诊断状态。\n3. 全端深度流量去重与缓存补漏（不降低弱网容灾、画质与流畅度）：\n   - 修复官方头像域（`mars-face.hortorgames.com`）与游戏静态媒体绕过 768MB 本地三级缓存、未命中触发 2× 重复拉流的问题，并为跨域头像补齐 `inflightDownloads` 单飞去重与 L1 热内存回填；\n   - 流式下载首包校验改为循环读满 64 字节（`readInitialPrefix`）并补齐 `CCZ!`/`PVRv2` 魔数，根除弱网 TLS 分片误判引发的 3× CDN 重下；\n   - 安卓 / iOS / Rust 回环层统一放行 `wxmini-resource.hortorgames.com` 走本地缓存，消除背景图等非 `/remote/` 资源重复拉流；\n   - 本地模拟推图快照（`OfficialBundleSnapshotManager`）与任务页配置表 / 背包图标全面复用 `ResourceProxyClient` 已落盘缓存与 gzip 压缩，避免跨模块重复下载 16~20MB 大包。\n4. 本次为非强制可选更新（`minVersionCode = 1`），沿用原正式版签名证书，兼容所有旧版本。",
+  "apkSize": 26806396,
+  "sha256": "b1226db8edfb8e8a1caf1251d9ec44b74a9e62063036ba486753742e886d5750",
+  "generatedAt": "2026-12-28T00:28:28Z",
   "iosLatestVersion": "3.4.4",
   "iosLatestVersionCode": 243,
   "iosFileName": "和光ios-v3.4.4.ipa",

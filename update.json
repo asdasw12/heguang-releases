@@ -1,16 +1,16 @@
 {
-  "latestVersion": "5.1.15",
-  "latestVersionCode": 333,
+  "latestVersion": "5.1.16",
+  "latestVersionCode": 334,
   "minVersionCode": 1,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.15/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.15.APK",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.16/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.16.APK",
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.15/heguang-android-v5.1.15.apk"
+    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.16/heguang-android-v5.1.16.apk"
   ],
-  "apkFileName": "和光安卓-v5.1.15.APK",
-  "changelog": "1. 根治红米 K80 至尊版（Redmi K80 Ultra / 天玑 9400+ `mt6991`）切后台/切屏返回黑屏必须重启 App 的问题，并同步加固天玑 9300 / 8300 切后台恢复：\n   - 精准收窄 Mali CSF 栅栏隔离白名单（`OemCompat.isMediaTekMaliFenceRisk` / `preferStableGraphicsMode`）：仅对实测存在互锁的 **天玑 9300/9300+（`mt6989`）** 与 **天玑 8300/8350（`mt6897`）** 启用 `:game` / `:task` 子进程隔离与保守显示；\n   - **天玑 9400/9400+（`mt6991`，如红米 K80 至尊版）** 及其他非高危天玑芯片全面回归正常主进程渲染路径，既彻底消除切后台黑屏，又同步恢复 120/144Hz 高刷解锁与正常预加载；\n   - 同步修复 `:game` 远程渲染子进程（`RemoteSlotClient` / `RemoteSlotGameService`）在 Android 14~17 切后台 `surfaceDestroyed` 后的黑屏缺陷：回前台后始终替换为全新 `SurfaceView` 避免复用旧 `SurfacePackage` 失效，并在 `MSG_REATTACH` / `MSG_RECOVER_BG` 时强制 `SurfaceControlViewHost.relayout` + 唤醒子进程 WebView 与 Cocos 主循环，确保天玑 9300/8300 切后台返回同样秒显不黑屏。\n2. 根治华为 Mate 80（纯血鸿蒙 HarmonyOS 7.0 + 卓易通）等机型开发者控制台帧率不更新、残留启动期 6.8 FPS 或 `-- FPS` 的采集缺陷，并深化卓易通兼容：\n   - 新增原生帧率诊断直通通道 `AndroidBinBridge.reportFpsDiag`（直接写入 `DevConsole`）并在 `document-start` 锁定原生 `console.log`，彻底免疫第三方用户脚本静默/重写 `console.log` 与卓易通 WebView `onConsoleMessage` 限流丢弃；\n   - 帧率统计升级为「`EVENT_AFTER_DRAW` + 零开销复用 Cocos `requestAnimFrame` 主循环」双源 1 秒实时窗口，丢弃预加载休眠 >4 秒脏跨窗，并在预加载接管、进游戏稳态（+2.6 秒）及打开开发者控制台停泊**前**即时抓拍最新一条真实 `[帧率]` 快照；\n   - 修正 `OemCompat.huaweiRuntimeKind` / `isZhuoYiTong`：华为品牌（排除荣耀）运行于 Android 13+（API 33+，如 Mate 80 API 36）精准识别为「华为卓易通」，新增 Android 13+ `GameManager.setGameState(MODE_GAMEPLAY_UNINTERRUPTIBLE)` 游戏态申报与 10 秒双向实时 VSync 复测（容器 90Hz 限帧清晰标注 `vsync=90Hz[容器上限]`）。\n3. 根治全屏模式下「开启帧率解锁退出设置页后又自动关闭」与「全屏进入游戏不显示右上角胶囊，需来回切页几次才出现」问题：\n   - 修复 `GameSettings.fpsUnlock` / `gamePreload` 读取器强乘 `!OemCompat.preferStableGraphicsMode()` 导致用户打开开关退出重进被强行弹回关闭的缺陷（9300/8300 原生刷新率投票与离屏预加载隔离已分别由 `OemCompat.shouldSkipRefreshRateVote` 与 `GameWebViewPreloader` 独立保护），同时加固 `LicensePlatformBridge.setGameSettingsJson` 先原子落盘全部偏好再执行钩子/视图副作用，并支持远程 `:game` 槽热同步高刷配置；\n   - 修复已移除界面的 `immersive_auto_hide_on_capture` 在老版本升级用户 `SharedPreferences` 与 Rust 回退默认值中残留 `true`，导致录屏/虚拟屏场景下 `ScreenCaptureAutoHide` 静默隐藏右上角胶囊的问题；\n   - 加固全屏右上角胶囊（`WebViewSlotBridge` / `FullscreenCapsuleOverlay` / `RemoteSlotClient` / `GameActivity` / `controller.rs`）首帧挂载与顶层 Z 序：盲水印先于胶囊挂载、容器首帧布局/全屏多阶段复核/解除控制台停泊/重建 WebView 或 `SurfaceView` 后均强制同步胶囊几何、恢复可见并置顶，新槽切入自动补同步全屏态，彻底根治进全屏漏显胶囊。\n4. 沿用原正式版签名证书与 `minVersionCode = 1`，非强制可选更新，100% 兼容所有旧版本；iOS 3.4.4（build 244）已同步上架 TestFlight。",
-  "apkSize": 26814588,
-  "sha256": "1d9d0f37badf5e941ddec0a0f01dc5c56839c32c98ee64428a7ab49013522f2d",
-  "generatedAt": "2026-12-28T02:08:14Z",
+  "apkFileName": "和光安卓-v5.1.16.APK",
+  "changelog": "1. 根治部分天玑（MediaTek Dimensity / Mali GPU）芯片切后台再切前台后，战斗中 Spine / 特效贴图丢失并变成黑色实心旋转方块的问题（云端核心补丁 `core_hg_apk_patch.js` / `core_hg_ios_patch.js` 已同步热部署至服务器）：\n   - **修复 WebGL 上下文恢复破坏材质引用与漏恢复 `.pvr`/`.pkm` 的根因**：彻底移除旧 `patch.js` 中 `asset._texture = null`（该写法会新建 `gfx.Texture2D`，导致现有 `sp.Skeleton._materialCache`、精灵与 FGUI 材质继续指向已失效旧 GPU 纹理而采样出 `(0,0,0,1)` 黑色实心方块），改为**原地替换 `gfx.Texture2D._glID`** 保留对象引用，并同步完整重建 `Device` 扩展/状态缓存、`ProgramLib._cache`（保留模板）、`MeshBuffer`/`QuadBuffer`/`SpineBuffer` 顶点索引缓冲、默认纹理及预览桥 GL 状态；\n   - **补齐全纹理格式原地恢复**：覆盖 `HTMLImageElement`、动态 `Canvas2D`（飘字/Label）、已释放图、`.pvr`（软解 RGBA8888 与硬件 PVRTC）、`.pkm`（ETC1 / RGBA_ETC1 双高度透明图集，走本地 768MB `ResourceProxyClient` 缓存零流量重载）及小型程序化二进制纹理；同步拦截 WebGL 断连期与后台静默期的纹理上传并打标待恢复；\n   - **天玑 / Mali 无 `webglcontextlost` 静默显存驱逐防护**：向前端注入 `window.__hgIsMediaTekSoc` 标识，并在 `WebViewSlotBridge` / `GameActivity` / `RemoteSlotGameService` 全生命周期补齐退后台打标与切回前台通知（覆盖短于 20 秒的快速切屏 / 悬浮窗切换）；天玑/Mali 机型返回前台待 Surface 稳定 120ms 后自动执行分帧（<=5ms/帧）原地贴图刷新（优先当前战场 Spine 与可见精灵，自动释放旧句柄零显存泄漏、零黑闪、零额外流量）；\n   - **全系天玑默认纹理格式统一优选 `png`**：更新 `OemCompat.resolveEffectiveTextureFormat` 覆盖全系天玑 Mali 芯片（含天玑 9400/9400+、9200、9000、8400、8200、8100 等，同时保持天玑 9400 走主进程渲染与 120/144Hz 高刷解锁不变），既跳过无硬件 PVRTC 带来的主线程 JS 软解卡顿与 Mali ETC1 驱动异常，又保留 CPU 位图使切后台切回毫秒级原地重建贴图。\n2. 沿用前序 v5.1.15 修复（红米 K80 至尊版天玑 9400+ 回归主进程不黑屏与高刷解锁、华为 Mate 80 鸿蒙 7.0 卓易通实时帧率直通采集、全屏模式帧率解锁防回关与右上角胶囊稳定显示）。\n3. 沿用原正式版签名证书与 `minVersionCode = 1`，非强制可选更新，100% 兼容所有旧版本；iOS 3.4.4（build 244）已同步上架 TestFlight。",
+  "apkSize": 26806396,
+  "sha256": "ea7d35600cc304e16abcd28168963546aefbb79bda5923a2154946cd30839cae",
+  "generatedAt": "2026-12-28T03:14:39Z",
   "iosLatestVersion": "3.4.4",
   "iosLatestVersionCode": 244,
   "iosFileName": "和光ios-v3.4.4.ipa",

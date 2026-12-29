@@ -1,18 +1,18 @@
 {
-  "latestVersion": "5.1.18",
-  "latestVersionCode": 336,
+  "latestVersion": "5.1.19",
+  "latestVersionCode": 337,
   "minVersionCode": 1,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.18/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.18.APK",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.19/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.19.APK",
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.18/heguang-android-v5.1.18.apk"
+    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.19/heguang-android-v5.1.19.apk"
   ],
-  "apkFileName": "和光安卓-v5.1.18.APK",
-  "changelog": "1. 苹果端（iOS）流畅度与内存体验全面跃升：\n   - 优化游戏画面纹理内存管理与后台图片解码机制，大幅降低长时间挂机与多开时的内存占用、卡顿与发热；\n   - 提升进游首屏与切图并发加载速度，减少进入游戏场景与切换界面时的等待时间；\n   - 优化游戏资源并发请求调度与后台待机功耗，在账号页停留时不再后台空转发热，全屏游玩更丝滑稳定。\n2. 双端运行期轻量减负：\n   - 精简游戏运行期间的后台帧率探针与定时轮询开销，进一步降低主线程抖动，让高刷新率画面更稳更跟手；\n   - 完整保留全端点击稳定修复、无感覆盖升级与旧版本兼容能力。\n3. 本次为非强制可选更新，沿用原正式版签名，支持直接覆盖无感升级，100% 兼容旧版本；苹果端与电脑端已同步发布新版。",
-  "apkSize": 26654844,
-  "sha256": "c7ad16d868989b7ce6f847fbdab820d55a232805336a565d7dfcad540b90fead",
-  "generatedAt": "2026-12-29T02:57:54Z",
+  "apkFileName": "和光安卓-v5.1.19.APK",
+  "changelog": "1. 全端稳定性与流畅度深度升级：\n   - 修复苹果端高刷游玩与长时间挂机偶发贴图异常、退回账号页提示滞留及切换页面延迟，同步升级至全新 iOS 27 系统适配（支持 iOS 15 及以上全部设备，外部文件直接打开导入更稳定）；\n   - 优化安卓与苹果双端资源缓存机制，扩容缓存空间、消除重复写入与卡顿等待，进游加载与切号更顺滑，同时提升高刷新率手机与华为鸿蒙设备的顺滑体验；\n   - 优化安卓后台本地推图并发调度、群控触控响应与异常自愈能力，大幅降低日志内存与存储占用，长时间挂机更稳更省电。\n2. 安全与自动更新全面加固：\n   - 强化更新下载线路的并发检测、防降级校验与安装包签名核验，更新更快更安全；\n   - 同步优化云端验证响应与防重放机制，降低网络波动与高并发时的误报率。\n3. 本次为非强制可选更新，沿用原正式版签名，支持直接覆盖无感升级，100% 兼容旧版本；苹果端与电脑端已同步发布新版。",
+  "apkSize": 26679420,
+  "sha256": "9df5e2e36b8f6b4be95036ca93e498acef2c69794aefbaf8de996a7add3877a0",
+  "generatedAt": "2026-12-29T05:43:57Z",
   "iosLatestVersion": "3.4.4",
   "iosLatestVersionCode": 248,
   "iosFileName": "和光ios-v3.4.4.ipa",
-  "iosGeneratedAt": "2026-12-29T03:06:16Z"
+  "iosGeneratedAt": "2026-12-29T05:43:57Z"
 }

@@ -1,21 +1,33 @@
 {
-  "latestVersion": "5.1.22",
-  "latestVersionCode": 340,
+  "latestVersion": "5.1.23",
+  "latestVersionCode": 341,
   "minVersionCode": 1,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.22/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.22.APK",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.23/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.23.APK",
   "cdnDownloadUrls": [
-    "https://al.yuanxing.icu/dl/android/heguang-android-v5.1.22.apk"
+    "https://al.yuanxing.icu/dl/android/heguang-android-v5.1.23.apk"
   ],
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.22/heguang-android-v5.1.22.apk"
+    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.23/heguang-android-v5.1.23.apk"
   ],
-  "apkFileName": "和光安卓-v5.1.22.APK",
-  "changelog": "1. 全端稳定性、流畅度与省电深度优化：\n   - 优化后台运行调度，应用切到后台后自动暂停非必要轮询任务，切回前台即时恢复同步，显著降低挂机发热与耗电；\n   - 收敛市场浏览、账号查询与更新检测的后台并发线程，减少切换页面与长时间挂机时的偶发掉帧；\n   - 清理安装包内重复内置脚本并加固多处边界容错，安装包更精简、长时间运行更稳健；\n   - 苹果端同步修复任务面板关闭后内存未及时释放及极端弹窗卡死隐患。\n2. 云端服务同步升级：\n   - 云端卡密服务已完成高速增量写入升级，高并发登录与验卡响应更快更稳；\n   - 修复电脑端游玩途中偶发误提示版本过低退回登录页的问题，电脑端已同步发布新版本。\n3. 本次为非强制可选更新，沿用原正式版签名，支持直接覆盖无感升级，100% 兼容旧版本与高速直连预下载秒装。",
-  "apkSize": 26666967,
-  "sha256": "c9553ca7ed9c67bf3d072b9f5460d84b918b35762e59b875ee5f90620a0aaa67",
-  "generatedAt": "2026-12-29T09:55:53Z",
+  "deltaPatches": [
+    {
+      "format": "HGDP1",
+      "fromVersion": "5.1.22",
+      "fromVersionCode": 340,
+      "fromSha256": "c9553ca7ed9c67bf3d072b9f5460d84b918b35762e59b875ee5f90620a0aaa67",
+      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-android-v5.1.22-to-v5.1.23.hgpatch",
+      "patchSize": 22459167,
+      "patchSha256": "43b2211a2dde6c97c5303d05872b2345336b5b184615fa4f93a313f070575c7b",
+      "savedPct": 11.55
+    }
+  ],
+  "apkFileName": "和光安卓-v5.1.23.APK",
+  "changelog": "1. 全端深度提速、顺滑度与省电全面升级：\n   - 优化本地数据读写与页面列表刷新，切换账号、查看排行、翻动列表与频繁修改设置更跟手，减少界面瞬时卡顿；\n   - 优化安卓端游戏画面触控防抢夺与后台静默存盘机制，长时间操作点击更精准、不误触且主界面不掉帧；\n   - 优化苹果端内置资源加载、多线程调度与后台水印刷新节奏，切后台更省电发热更低、返回游戏恢复更顺滑；\n   - 进一步精简安装包体积并优化启动预热路径，安装更快、冷启动与进游戏速度同步提升。\n2. 云端服务与热更新体系同步升级：\n   - 阿里云卡密服务同步完成网络协议加速与全量高并发无阻塞写入升级，高峰期登录验卡与跨区拉取更稳更快；\n   - 同步上线跨版本省流量差分补丁与电脑端全新版本，电脑端完整保留经典版与新版双皮肤无缝切换。\n3. 本次为非强制可选更新，沿用原正式版签名，支持直接覆盖无感升级，100% 兼容旧版本与高速直连预下载秒装。",
+  "apkSize": 25393111,
+  "sha256": "5783f49632d6876344816bd6f2e2101695b3999f127865eef3a24f208e7bbfa9",
+  "generatedAt": "2026-12-29T11:27:06Z",
   "iosLatestVersion": "3.4.4",
   "iosLatestVersionCode": 250,
   "iosFileName": "和光ios-v3.4.4.ipa",
-  "iosGeneratedAt": "2026-12-29T09:55:53Z"
+  "iosGeneratedAt": "2026-12-29T11:27:06Z"
 }

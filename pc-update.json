@@ -1,29 +1,29 @@
 {
-  "latestVersion": "2.0.8",
-  "latestVersionCode": 199,
+  "latestVersion": "2.0.9",
+  "latestVersionCode": 200,
   "minVersionCode": 0,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v2.0.8/%E5%92%8C%E5%85%89-pc-v2.0.8.exe",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v2.0.9/%E5%92%8C%E5%85%89-pc-v2.0.9.exe",
   "cdnDownloadUrls": [
-    "https://al.yuanxing.icu/dl/pc/heguang-pc-v2.0.8.exe"
+    "https://al.yuanxing.icu/dl/pc/heguang-pc-v2.0.9.exe"
   ],
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.0.8/heguang-pc-v2.0.8.exe"
+    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.0.9/heguang-pc-v2.0.9.exe"
   ],
   "deltaPatches": [
     {
       "format": "HGDP1",
-      "fromVersion": "2.0.7",
-      "fromVersionCode": 198,
-      "fromSha256": "0a008ad67a077b3ae6f7803c572ac3e4ddebbd31711258f643c77f567be47cb1",
-      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-pc-v2.0.7-to-v2.0.8.hgpatch",
-      "patchSize": 11650515,
-      "patchSha256": "3dae604e9550f4a64b53e30e653249c3112cea0cf2e137447eac7835b0c91b2b",
-      "savedPct": 27.39
+      "fromVersion": "2.0.8",
+      "fromVersionCode": 199,
+      "fromSha256": "d4db6cb424234fbd5401e352fdd3068a4e5923ec2194c192b46419485afb8203",
+      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-pc-v2.0.8-to-v2.0.9.hgpatch",
+      "patchSize": 11607013,
+      "patchSha256": "e60f96a3c369f525bd183a5a2e7db86990a6d489e78cbb7811dbe0072913ce0b",
+      "savedPct": 27.81
     }
   ],
-  "fileName": "和光-pc-v2.0.8.exe",
-  "changelog": "1. 多开内存与运行速度全面升级：\n   - 独立游戏窗与子窗口切到后台或最小化时自动进入低内存节能档位，切回前台瞬间恢复全速，多开挂机更省内存、更稳不卡顿；\n   - 升级底层内存分配与资源缓存引擎，多窗口同时启动加载画面、图标与配置时响应更快、卡顿大幅减少；\n   - 后台并发任务收口到固定工作池，避免同时开多个窗口时瞬间抢占系统资源。\n2. 经典界面与现代界面双外观进一步提速瘦身：\n   - 完整保留经典界面与现代界面一键无感切换，两套外观下的账号列表、脚本列表与市场列表全部升级防重绘刷新，切页与状态同步更丝滑且不再跳回顶部；\n   - 全面精简打包资源体积，安装包更小、启动打开界面更快。\n3. 云端同步加速与防篡改加固：\n   - 云端服务器同步开启高速网络拥塞优化与极速验卡缓存，登录、切换账号与拉取脚本更稳更快；\n   - 升级运行时防注入与防篡改巡检能力，并同步支持后续小体积增量差量更新机制；\n   - 沿用原官方数字签名，100% 兼容旧版本与直连高速无感覆盖升级。",
-  "fileSize": 16045192,
-  "sha256": "d4db6cb424234fbd5401e352fdd3068a4e5923ec2194c192b46419485afb8203",
-  "generatedAt": "2026-12-29T11:26:46Z"
+  "fileName": "和光-pc-v2.0.9.exe",
+  "changelog": "1. QQ 扫码登录与免扫凭证稳定性全面升级：\n   - 全面升级电脑端 QQ 扫码与免扫长效保持机制，消除瞬时网络抖动、杀毒软件短暂占用文件等导致的误判过期，大幅延长凭证可用时长、减少重复扫码；\n   - 优化本地凭据内存缓存与启动静默保活，同步接入云端双线路容灾加速，多开切号、刷新角色与进游校验更快更稳。\n2. 网页游戏点击兼容与纯净诊断支持：\n   - 修复电脑端游戏画面兼容脚本中偶发空引用异常，并同步支持只读点击现场取证与纯净诊断开关，便于精准排查极端环境下的画面点击异常。\n3. 经典界面与现代界面完整保留与全栈同步：\n   - 完整保留经典界面与现代界面双外观无缝切换，同步配套云端服务与工具脚本性能升级；\n   - 沿用原官方数字签名，100% 兼容旧版本与直连高速无感覆盖升级。",
+  "fileSize": 16077888,
+  "sha256": "ed89398062aaa22f7787d37c63bd29995cb75d0a15f8aef59e3f28c36b1ea9ec",
+  "generatedAt": "2026-12-29T14:57:54Z"
 }

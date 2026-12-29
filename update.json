@@ -1,33 +1,33 @@
 {
-  "latestVersion": "5.1.23",
-  "latestVersionCode": 341,
+  "latestVersion": "5.1.24",
+  "latestVersionCode": 342,
   "minVersionCode": 1,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.23/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.23.APK",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.24/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.24.APK",
   "cdnDownloadUrls": [
-    "https://al.yuanxing.icu/dl/android/heguang-android-v5.1.23.apk"
+    "https://al.yuanxing.icu/dl/android/heguang-android-v5.1.24.apk"
   ],
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.23/heguang-android-v5.1.23.apk"
+    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.24/heguang-android-v5.1.24.apk"
   ],
   "deltaPatches": [
     {
       "format": "HGDP1",
-      "fromVersion": "5.1.22",
-      "fromVersionCode": 340,
-      "fromSha256": "c9553ca7ed9c67bf3d072b9f5460d84b918b35762e59b875ee5f90620a0aaa67",
-      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-android-v5.1.22-to-v5.1.23.hgpatch",
-      "patchSize": 22459167,
-      "patchSha256": "43b2211a2dde6c97c5303d05872b2345336b5b184615fa4f93a313f070575c7b",
-      "savedPct": 11.55
+      "fromVersion": "5.1.23",
+      "fromVersionCode": 341,
+      "fromSha256": "5783f49632d6876344816bd6f2e2101695b3999f127865eef3a24f208e7bbfa9",
+      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-android-v5.1.23-to-v5.1.24.hgpatch",
+      "patchSize": 16794979,
+      "patchSha256": "8d9fcbf2f177c462a61f33859d910777d4dc9a9b9244802a8af8058f8f90d779",
+      "savedPct": 33.98
     }
   ],
-  "apkFileName": "和光安卓-v5.1.23.APK",
-  "changelog": "1. 全端深度提速、顺滑度与省电全面升级：\n   - 优化本地数据读写与页面列表刷新，切换账号、查看排行、翻动列表与频繁修改设置更跟手，减少界面瞬时卡顿；\n   - 优化安卓端游戏画面触控防抢夺与后台静默存盘机制，长时间操作点击更精准、不误触且主界面不掉帧；\n   - 优化苹果端内置资源加载、多线程调度与后台水印刷新节奏，切后台更省电发热更低、返回游戏恢复更顺滑；\n   - 进一步精简安装包体积并优化启动预热路径，安装更快、冷启动与进游戏速度同步提升。\n2. 云端服务与热更新体系同步升级：\n   - 阿里云卡密服务同步完成网络协议加速与全量高并发无阻塞写入升级，高峰期登录验卡与跨区拉取更稳更快；\n   - 同步上线跨版本省流量差分补丁与电脑端全新版本，电脑端完整保留经典版与新版双皮肤无缝切换。\n3. 本次为非强制可选更新，沿用原正式版签名，支持直接覆盖无感升级，100% 兼容旧版本与高速直连预下载秒装。",
-  "apkSize": 25393111,
-  "sha256": "5783f49632d6876344816bd6f2e2101695b3999f127865eef3a24f208e7bbfa9",
-  "generatedAt": "2026-12-29T11:27:06Z",
+  "apkFileName": "和光安卓-v5.1.24.APK",
+  "changelog": "1. 修复苹果端发热/低电量状态切换闪退问题：\n   - 修复部分苹果机型在运行游戏期间触发系统温控或电量状态变化时偶发闪退的问题，同步加固多处系统回调的线程安全性与游戏槽位并发保护，长时间挂机与切后台更稳定。\n2. QQ 扫码登录与免扫长效保持全面升级：\n   - 全面重构 QQ 扫码登录与免扫凭证续期链路，消除网络瞬断或短暂波动导致的误判过期，显著延长免扫有效周期、减少反复重新扫码；\n   - 优化本地凭据读写缓存与静默保活节奏，同时升级云端双线路容灾加速，高峰期扫码登录、切号换票与进游验证响应更快更稳。\n3. 安卓端新增零干扰点击现场取证工具：\n   - 控制台与全屏右上角胶囊菜单均新增「抓拍点击现场」一键取证入口，并新增「纯净诊断模式」开关，只读记录触控全链路与页面状态，便于偶发点击异常时快速精准定位问题且零干扰正常操作。\n4. 配套脚本与全端同步升级：\n   - 云端服务及配套工具脚本同步完成并发性能与流畅度升级；本次为非强制可选更新，沿用原正式版签名，支持直接覆盖无感升级，100% 兼容旧版本与高速直连预下载秒装。",
+  "apkSize": 25438167,
+  "sha256": "2bbf579c6258dd69a1c0386a350d6cf1e8895786f1b2e273350f8359fc2c982b",
+  "generatedAt": "2026-12-29T14:57:54Z",
   "iosLatestVersion": "3.4.4",
-  "iosLatestVersionCode": 250,
+  "iosLatestVersionCode": 254,
   "iosFileName": "和光ios-v3.4.4.ipa",
-  "iosGeneratedAt": "2026-12-29T11:27:06Z"
+  "iosGeneratedAt": "2026-12-29T14:57:54Z"
 }

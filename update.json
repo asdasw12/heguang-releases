@@ -1,16 +1,16 @@
 {
-  "latestVersion": "5.1.16",
-  "latestVersionCode": 334,
+  "latestVersion": "5.1.17",
+  "latestVersionCode": 335,
   "minVersionCode": 1,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.16/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.16.APK",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.17/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.17.APK",
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.16/heguang-android-v5.1.16.apk"
+    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.17/heguang-android-v5.1.17.apk"
   ],
-  "apkFileName": "和光安卓-v5.1.16.APK",
-  "changelog": "1. 根治部分天玑（MediaTek Dimensity / Mali GPU）芯片切后台再切前台后，战斗中 Spine / 特效贴图丢失并变成黑色实心旋转方块的问题（云端核心补丁 `core_hg_apk_patch.js` / `core_hg_ios_patch.js` 已同步热部署至服务器）：\n   - **修复 WebGL 上下文恢复破坏材质引用与漏恢复 `.pvr`/`.pkm` 的根因**：彻底移除旧 `patch.js` 中 `asset._texture = null`（该写法会新建 `gfx.Texture2D`，导致现有 `sp.Skeleton._materialCache`、精灵与 FGUI 材质继续指向已失效旧 GPU 纹理而采样出 `(0,0,0,1)` 黑色实心方块），改为**原地替换 `gfx.Texture2D._glID`** 保留对象引用，并同步完整重建 `Device` 扩展/状态缓存、`ProgramLib._cache`（保留模板）、`MeshBuffer`/`QuadBuffer`/`SpineBuffer` 顶点索引缓冲、默认纹理及预览桥 GL 状态；\n   - **补齐全纹理格式原地恢复**：覆盖 `HTMLImageElement`、动态 `Canvas2D`（飘字/Label）、已释放图、`.pvr`（软解 RGBA8888 与硬件 PVRTC）、`.pkm`（ETC1 / RGBA_ETC1 双高度透明图集，走本地 768MB `ResourceProxyClient` 缓存零流量重载）及小型程序化二进制纹理；同步拦截 WebGL 断连期与后台静默期的纹理上传并打标待恢复；\n   - **天玑 / Mali 无 `webglcontextlost` 静默显存驱逐防护**：向前端注入 `window.__hgIsMediaTekSoc` 标识，并在 `WebViewSlotBridge` / `GameActivity` / `RemoteSlotGameService` 全生命周期补齐退后台打标与切回前台通知（覆盖短于 20 秒的快速切屏 / 悬浮窗切换）；天玑/Mali 机型返回前台待 Surface 稳定 120ms 后自动执行分帧（<=5ms/帧）原地贴图刷新（优先当前战场 Spine 与可见精灵，自动释放旧句柄零显存泄漏、零黑闪、零额外流量）；\n   - **全系天玑默认纹理格式统一优选 `png`**：更新 `OemCompat.resolveEffectiveTextureFormat` 覆盖全系天玑 Mali 芯片（含天玑 9400/9400+、9200、9000、8400、8200、8100 等，同时保持天玑 9400 走主进程渲染与 120/144Hz 高刷解锁不变），既跳过无硬件 PVRTC 带来的主线程 JS 软解卡顿与 Mali ETC1 驱动异常，又保留 CPU 位图使切后台切回毫秒级原地重建贴图。\n2. 沿用前序 v5.1.15 修复（红米 K80 至尊版天玑 9400+ 回归主进程不黑屏与高刷解锁、华为 Mate 80 鸿蒙 7.0 卓易通实时帧率直通采集、全屏模式帧率解锁防回关与右上角胶囊稳定显示）。\n3. 沿用原正式版签名证书与 `minVersionCode = 1`，非强制可选更新，100% 兼容所有旧版本；iOS 3.4.4（build 244）已同步上架 TestFlight。",
-  "apkSize": 26806396,
-  "sha256": "ea7d35600cc304e16abcd28168963546aefbb79bda5923a2154946cd30839cae",
-  "generatedAt": "2026-12-28T03:14:39Z",
+  "apkFileName": "和光安卓-v5.1.17.APK",
+  "changelog": "1. 全面根治游戏内偶发“点不动 / 点击无响应 / 坐标偏移”问题：\n   - 彻底修复切界面、切后台、展开顶部栏、多开切窗或长时间挂机后偶尔收不到点击指令的问题；\n   - 修复移动端外接鼠标、触控笔及平板/鸿蒙卓易通环境下偶发点不中或无响应的问题；\n   - 自动识别并释放异常残留的透明遮罩与弹窗锁屏，显著提升点击跟手度与连续操作流畅度。\n2. 全端性能与加载体验深度提速：\n   - 升级游戏资源热缓存读取速度，多资源并发加载零排队卡顿，进入游戏与切换场景更丝滑；\n   - 优化本地账号、脚本与设置保存速度，多项开关一次性保存更稳更快；\n   - 协同云端服务器完成高并发验证缓存与时钟校准升级，登录校验更快、安装包更精简、冷启动更迅捷。\n3. 本次为非强制可选更新，沿用原正式版签名，支持直接覆盖无感升级，100% 兼容所有旧版本；iOS 与 PC 端已同步推送新版打包。",
+  "apkSize": 26654844,
+  "sha256": "e072d5e6894dc16976a1f7a00a743354a1b2f30670ee8f43f11d64466815e382",
+  "generatedAt": "2026-12-29T01:04:35Z",
   "iosLatestVersion": "3.4.4",
   "iosLatestVersionCode": 244,
   "iosFileName": "和光ios-v3.4.4.ipa",

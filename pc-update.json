@@ -1,14 +1,14 @@
 {
-  "latestVersion": "2.0.1",
-  "latestVersionCode": 192,
+  "latestVersion": "2.0.2",
+  "latestVersionCode": 193,
   "minVersionCode": 0,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v2.0.1/%E5%92%8C%E5%85%89-pc-v2.0.1.exe",
-  "fileName": "和光-pc-v2.0.1.exe",
-  "changelog": "1. 全面优化游戏内点击响应稳定性：\r\n   - 修复窗口缩放、切换界面、切后台或长时间挂机后偶发点击无反应、坐标偏移及按钮卡死问题；\r\n   - 遇到透明弹窗或脚本残留遮罩阻挡点击时自动释放拦截，大幅降低点不动与卡死概率。\r\n2. 全链路性能与响应速度优化：\r\n   - 优化本地账号、配置与脚本读写速度，减少切换与保存设置时的卡顿；\r\n   - 优化登录验证与云端服务时钟自动校准，配合服务器缓存升级，验证响应更快更稳。\r\n3. 完整保留 v2.0.0 独立弹出小窗等比缩放、双源自动更新与多态安全防护能力；本次为非强制可选更新，100% 兼容旧版本平滑自动升级。\r\n",
-  "fileSize": 16257752,
-  "sha256": "37de6025c3ff4ba0fcd99dfce44d32624c04f47abf17ffc818c560d253818c00",
-  "generatedAt": "2026-12-29T00:44:30Z",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v2.0.2/%E5%92%8C%E5%85%89-pc-v2.0.2.exe",
+  "fileName": "和光-pc-v2.0.2.exe",
+  "changelog": "1. 桌面端核心架构全面模块化升级：\r\n   - 优化主程序与窗口、游戏宿主、网络代理、脚本注入与账号管理模块协作效率，提升长期运行与多开切换的稳定性；\r\n   - 同步底层共享存储与安全通信组件更新，进一步提升配置与账号数据读写表现。\r\n2. 完整保留 v2.0.1 点击响应修复、独立弹出小窗等比缩放、双源自动更新与安全防护能力；本次为非强制可选更新，100% 兼容旧版本平滑自动升级。\r\n",
+  "fileSize": 16247088,
+  "sha256": "e53d7acd976d828191c3145b893bb91c576cdf4b72f064a11a3849f8754b4bff",
+  "generatedAt": "2026-12-29T03:05:18Z",
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.0.1/-pc-v2.0.1.exe"
+    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.0.2/-pc-v2.0.2.exe"
   ]
 }

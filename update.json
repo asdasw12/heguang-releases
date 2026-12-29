@@ -1,18 +1,18 @@
 {
-  "latestVersion": "5.1.19",
-  "latestVersionCode": 337,
+  "latestVersion": "5.1.20",
+  "latestVersionCode": 338,
   "minVersionCode": 1,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.19/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.19.APK",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.20/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.20.APK",
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.19/heguang-android-v5.1.19.apk"
+    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.20/heguang-android-v5.1.20.apk"
   ],
-  "apkFileName": "和光安卓-v5.1.19.APK",
-  "changelog": "1. 全端稳定性与流畅度深度升级：\n   - 修复苹果端高刷游玩与长时间挂机偶发贴图异常、退回账号页提示滞留及切换页面延迟，同步升级至全新 iOS 27 系统适配（支持 iOS 15 及以上全部设备，外部文件直接打开导入更稳定）；\n   - 优化安卓与苹果双端资源缓存机制，扩容缓存空间、消除重复写入与卡顿等待，进游加载与切号更顺滑，同时提升高刷新率手机与华为鸿蒙设备的顺滑体验；\n   - 优化安卓后台本地推图并发调度、群控触控响应与异常自愈能力，大幅降低日志内存与存储占用，长时间挂机更稳更省电。\n2. 安全与自动更新全面加固：\n   - 强化更新下载线路的并发检测、防降级校验与安装包签名核验，更新更快更安全；\n   - 同步优化云端验证响应与防重放机制，降低网络波动与高并发时的误报率。\n3. 本次为非强制可选更新，沿用原正式版签名，支持直接覆盖无感升级，100% 兼容旧版本；苹果端与电脑端已同步发布新版。",
-  "apkSize": 26679420,
-  "sha256": "9df5e2e36b8f6b4be95036ca93e498acef2c69794aefbaf8de996a7add3877a0",
-  "generatedAt": "2026-12-29T05:43:57Z",
+  "apkFileName": "和光安卓-v5.1.20.APK",
+  "changelog": "1. 网络兼容与控制台体验优化：\n   - 修复开启常规加速器或科学网络时偶发误报“网络异常”及更新后无法正常进游的问题，日常网络切换更稳定；\n   - 优化长时间切后台返回后自动重连的提示级别，减少控制台里无关的红色报错干扰。\n2. 华为鸿蒙与全端高帧率流畅度升级：\n   - 专项优化华为 Mate 80 / Pura 70 等鸿蒙与卓易通设备的画面渲染效率与高刷节奏，显著减少掉帧抖动，同时校准控制台实时帧率显示；\n   - 同步升级苹果端至最新系统适配（支持 iOS 15 及以上全部设备，外部文件直接打开导入更稳），优化双端资源缓存空间与进游加载速度；\n   - 优化安卓后台本地推图调度、群控触控响应与日志存储占用，长时间挂机更稳更省电。\n3. 安全与自动更新加固：\n   - 强化更新线路并发检测与安装包校验，升级更快更稳；全面升级客户端本地与云端双向安全防护，进一步保障账号与卡密安全。\n4. 本次为非强制可选更新，沿用原正式版签名，支持直接覆盖无感升级，100% 兼容旧版本；苹果端与电脑端已同步发布新版。",
+  "apkSize": 26671228,
+  "sha256": "88b70d62c88882f21d5fbcffc4a7e688f4ac348c5fed30708d37130103ff13f5",
+  "generatedAt": "2026-12-29T07:08:24Z",
   "iosLatestVersion": "3.4.4",
-  "iosLatestVersionCode": 248,
+  "iosLatestVersionCode": 250,
   "iosFileName": "和光ios-v3.4.4.ipa",
-  "iosGeneratedAt": "2026-12-29T05:43:57Z"
+  "iosGeneratedAt": "2026-12-29T07:08:24Z"
 }

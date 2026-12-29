@@ -1,14 +1,14 @@
 {
-  "latestVersion": "2.0.4",
-  "latestVersionCode": 195,
+  "latestVersion": "2.0.5",
+  "latestVersionCode": 196,
   "minVersionCode": 0,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v2.0.4/%E5%92%8C%E5%85%89-pc-v2.0.4.exe",
-  "fileName": "和光-pc-v2.0.4.exe",
-  "changelog": "1. 电脑端核心性能与多开体验全面升级：\r\n   - 全面重构本地网络与长连接转发机制，大幅降低多开挂机时的空载唤醒与资源占用，长挂更流畅、更省电；\r\n   - 优化脚本缓存与本地市场加载机制，二次启动直接秒读缓存，不再重复拉取；修复独立弹出小窗切回焦点偶发失灵的问题。\r\n2. 自动更新与安全防护全面强化：\r\n   - 修复部分网络环境下更新清单解析异常的问题，切换为双源并行测速检测，国内查更新与下载安装更快更稳；\r\n   - 强化游戏页面与主壳之间的安全边界隔离，全面升级本地防篡改与云端双向验签保护，进一步保障账号与卡密安全。\r\n3. 本次为非强制可选更新，100% 兼容旧版本平滑自动升级，支持一键直接安装更新。\r\n",
-  "fileSize": 16265984,
-  "sha256": "3289a7fe548c7deaed956987f48270167204c7aff490709656b4b56c80172925",
-  "generatedAt": "2026-12-29T06:46:23Z",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v2.0.5/%E5%92%8C%E5%85%89-pc-v2.0.5.exe",
+  "fileName": "和光-pc-v2.0.5.exe",
+  "changelog": "1. 修复部分电脑偶发游戏页面白屏崩溃（无法打开此页）的问题：\r\n   - 优化电脑端图形与安全兼容策略，解决与部分显卡驱动、输入法或安全软件冲突导致的偶发页面异常；\r\n   - 新增页面异常自动恢复与兼容模式切换机制，遇到偶发中断时自动重新加载画面，无需手动重启客户端。\r\n2. 后台挂机与日志体验优化：\r\n   - 优化挂机久放切回时的重连提示，减少控制台无关红色报错干扰；\r\n   - 保持 100% 兼容旧版本平滑自动升级，支持一键直接安装更新。\r\n",
+  "fileSize": 16258768,
+  "sha256": "c22bda07f9a23664521d20c87ee7bebe25a70ac98123a08b09bd309f0f152efd",
+  "generatedAt": "2026-12-29T07:12:26Z",
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.0.4/-pc-v2.0.4.exe"
+    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.0.5/-pc-v2.0.5.exe"
   ]
 }

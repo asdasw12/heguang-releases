@@ -1,18 +1,21 @@
 {
-  "latestVersion": "5.1.20",
-  "latestVersionCode": 338,
+  "latestVersion": "5.1.21",
+  "latestVersionCode": 339,
   "minVersionCode": 1,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.20/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.20.APK",
-  "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.20/heguang-android-v5.1.20.apk"
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.21/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.21.APK",
+  "cdnDownloadUrls": [
+    "https://al.yuanxing.icu/dl/android/heguang-android-v5.1.21.apk"
   ],
-  "apkFileName": "和光安卓-v5.1.20.APK",
-  "changelog": "1. 网络兼容与控制台体验优化：\n   - 修复开启常规加速器或科学网络时偶发误报“网络异常”及更新后无法正常进游的问题，日常网络切换更稳定；\n   - 优化长时间切后台返回后自动重连的提示级别，减少控制台里无关的红色报错干扰。\n2. 华为鸿蒙与全端高帧率流畅度升级：\n   - 专项优化华为 Mate 80 / Pura 70 等鸿蒙与卓易通设备的画面渲染效率与高刷节奏，显著减少掉帧抖动，同时校准控制台实时帧率显示；\n   - 同步升级苹果端至最新系统适配（支持 iOS 15 及以上全部设备，外部文件直接打开导入更稳），优化双端资源缓存空间与进游加载速度；\n   - 优化安卓后台本地推图调度、群控触控响应与日志存储占用，长时间挂机更稳更省电。\n3. 安全与自动更新加固：\n   - 强化更新线路并发检测与安装包校验，升级更快更稳；全面升级客户端本地与云端双向安全防护，进一步保障账号与卡密安全。\n4. 本次为非强制可选更新，沿用原正式版签名，支持直接覆盖无感升级，100% 兼容旧版本；苹果端与电脑端已同步发布新版。",
+  "fallbackDownloadUrls": [
+    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.21/heguang-android-v5.1.21.apk"
+  ],
+  "apkFileName": "和光安卓-v5.1.21.APK",
+  "changelog": "1. 自动更新下载大幅提速与 Wi-Fi 预下载秒装：\n   - 新增国内高速直连下载线路与 6 线程并发分段加速，更新安装包下载速度大幅提升，遇到线路波动时自动无缝切换备用线路；\n   - 新增 Wi-Fi 环境下后台静默预下载，检测到新版本后自动提前拉取并校验安装包，切回手机流量时自动暂停不偷跑流量，下载就绪后点击「立即更新」即可零等待直接安装；\n   - 安装包下载全程继续严格校验完整性与官方签名，更新更安心。\n2. 本次为非强制可选更新，沿用原正式版签名，支持直接覆盖无感升级，100% 兼容旧版本；电脑端已同步升级高速更新线路。",
   "apkSize": 26671228,
-  "sha256": "88b70d62c88882f21d5fbcffc4a7e688f4ac348c5fed30708d37130103ff13f5",
-  "generatedAt": "2026-12-29T07:08:24Z",
+  "sha256": "dfd3f7323e9c52ebbbc3eb55bb177f8f7e28c15255991d2ff6070162819446bc",
+  "generatedAt": "2026-12-29T08:40:22Z",
   "iosLatestVersion": "3.4.4",
   "iosLatestVersionCode": 250,
   "iosFileName": "和光ios-v3.4.4.ipa",
-  "iosGeneratedAt": "2026-12-29T07:08:24Z"
+  "iosGeneratedAt": "2026-12-29T08:40:22Z"
 }

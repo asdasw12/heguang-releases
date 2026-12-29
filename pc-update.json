@@ -1,17 +1,17 @@
 {
-  "latestVersion": "2.0.6",
-  "latestVersionCode": 197,
+  "latestVersion": "2.0.7",
+  "latestVersionCode": 198,
   "minVersionCode": 0,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v2.0.6/%E5%92%8C%E5%85%89-pc-v2.0.6.exe",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v2.0.7/%E5%92%8C%E5%85%89-pc-v2.0.7.exe",
   "cdnDownloadUrls": [
-    "https://al.yuanxing.icu/dl/pc/heguang-pc-v2.0.6.exe"
+    "https://al.yuanxing.icu/dl/pc/heguang-pc-v2.0.7.exe"
   ],
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.0.6/heguang-pc-v2.0.6.exe"
+    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.0.7/heguang-pc-v2.0.7.exe"
   ],
-  "fileName": "和光-pc-v2.0.6.exe",
-  "changelog": "1. 自动更新下载大幅提速与后台预下载秒装：\n   - 新增国内高速直连下载线路与 6 线程并发分段加速，更新安装包下载速度大幅提升，线路波动时自动无缝切换备用线路；\n   - 新增检测到新版本后后台静默预下载并提前校验数字签名与完整性，下载完成后点击「立即更新」即可零等待直接静默安装并重启新版；\n   - 继续保持全自动清理过期旧安装包，不额外占用磁盘空间。\n2. 保持 100% 兼容旧版本平滑自动升级，支持一键直接覆盖安装更新。",
-  "fileSize": 16277104,
-  "sha256": "de1b9824d7e2ad6964c0623358807afe7a6c93d34a60c0ae89d21aebbbc59d8b",
-  "generatedAt": "2026-12-29T08:45:08Z"
+  "fileName": "和光-pc-v2.0.7.exe",
+  "changelog": "1. 修复游戏正常游玩期间偶发误报「当前应用版本过低」退回卡密登录页的问题：\n   - 云端已同步完成电脑端独立版本通道隔离，不再受手机端版本影响，已安装版本即时生效；\n   - 同步加强长时间挂机与多开运行时的在线状态检测稳定性。\n2. 经典界面与现代界面双外观体验升级与更流畅：\n   - 完整保留经典界面与现代界面自由切换，统一底层代理、连点、账号安全、桌宠与游戏连接能力，修复两套界面偶发不一致的问题；\n   - 优化高频刷新时的界面绘制效率，减少闪烁与列表跳动；\n   - 优化多窗口同时启动加载资源时的调度速度，开启更顺畅、运行更省资源。\n3. 保持完全兼容旧版本与官方数字签名，支持高速直连下载与后台静默预下载一键覆盖升级。",
+  "fileSize": 16175104,
+  "sha256": "0a008ad67a077b3ae6f7803c572ac3e4ddebbd31711258f643c77f567be47cb1",
+  "generatedAt": "2026-12-29T09:53:44Z"
 }

@@ -1,14 +1,14 @@
 {
-  "latestVersion": "2.0.0",
-  "latestVersionCode": 191,
+  "latestVersion": "2.0.1",
+  "latestVersionCode": 192,
   "minVersionCode": 0,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v2.0.0/%E5%92%8C%E5%85%89-pc-v2.0.0.exe",
-  "fileName": "和光-pc-v2.0.0.exe",
-  "changelog": "1. 全面修复独立窗口（弹出小窗）等比缩放与跨屏 DPI 异常问题：\r\n   - 弹出独立游戏窗口新增 Win32 `WM_SIZING` 拖拽纵横比锁定与非客户区尺寸精确扣减，拖拽任意边框/四角均严格保持 9:16 比例且不出现黑边或画面挤压；\r\n   - 修复多显示器不同缩放率（跨屏 DPI 切换）及“最大化/还原/停靠回主窗”时的窗口尺寸漂移、覆盖层对齐偏移与渲染缩放异常。\r\n2. 彻底修复 PC 自动更新数字签名校验失败与错误提示链路问题，并上线两级 PKI 双轨验签架构：\r\n   - 修复 CDN 缓存命中旧版更新清单问题（新增防缓存时间戳参数与双源取最新版本裁决），下载完成后立即刷新 100% 进度再校验，校验异常自动写入 `update-verify.log` 并准确展示目标版本号与失败详情；\r\n   - 客户端内置两级 PKI 验签引擎（`Heguang Root CA -> PC Sub-CA -> 每版短效叶证书`），同时完整保留旧版固定证书双轨兼容。\r\n3. 升级资源包为 `HGP4` 每版动态多态按需解密格式（支持 `HGP1/2/3` 向后兼容），移除启动整包常驻内存，按需解密并立即擦除临时明文，显著降低内存 Dump 风险。\r\n4. 重要兼容说明：本次 `v2.0.0` 为**桥接兼容版**（非强制更新，`minVersionCode = 0`），沿用既有长期代码签名证书签发，`v1.9.3 ~ v1.9.9` 旧版可直接无感自动更新且旧版可继续正常运行。\r\n",
-  "fileSize": 16247864,
-  "sha256": "2857fa18efe1e9d77c6ae4c3fa6711a7c776ca0e66ee33f235ef9a78564e40d2",
-  "generatedAt": "2026-12-27T17:02:00Z",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v2.0.1/%E5%92%8C%E5%85%89-pc-v2.0.1.exe",
+  "fileName": "和光-pc-v2.0.1.exe",
+  "changelog": "1. 全面优化游戏内点击响应稳定性：\r\n   - 修复窗口缩放、切换界面、切后台或长时间挂机后偶发点击无反应、坐标偏移及按钮卡死问题；\r\n   - 遇到透明弹窗或脚本残留遮罩阻挡点击时自动释放拦截，大幅降低点不动与卡死概率。\r\n2. 全链路性能与响应速度优化：\r\n   - 优化本地账号、配置与脚本读写速度，减少切换与保存设置时的卡顿；\r\n   - 优化登录验证与云端服务时钟自动校准，配合服务器缓存升级，验证响应更快更稳。\r\n3. 完整保留 v2.0.0 独立弹出小窗等比缩放、双源自动更新与多态安全防护能力；本次为非强制可选更新，100% 兼容旧版本平滑自动升级。\r\n",
+  "fileSize": 16257752,
+  "sha256": "37de6025c3ff4ba0fcd99dfce44d32624c04f47abf17ffc818c560d253818c00",
+  "generatedAt": "2026-12-29T00:44:30Z",
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.0.0/-pc-v2.0.0.exe"
+    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.0.1/-pc-v2.0.1.exe"
   ]
 }

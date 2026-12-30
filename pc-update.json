@@ -1,29 +1,39 @@
 {
-  "latestVersion": "2.1.0",
-  "latestVersionCode": 201,
+  "latestVersion": "2.1.1",
+  "latestVersionCode": 202,
   "minVersionCode": 0,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v2.1.0/%E5%92%8C%E5%85%89-pc-v2.1.0.exe",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v2.1.1/%E5%92%8C%E5%85%89-pc-v2.1.1.exe",
   "cdnDownloadUrls": [
-    "https://al.yuanxing.icu/dl/pc/heguang-pc-v2.1.0.exe"
+    "https://al.yuanxing.icu/dl/pc/heguang-pc-v2.1.1.exe"
   ],
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.1.0/heguang-pc-v2.1.0.exe"
+    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.1.1/heguang-pc-v2.1.1.exe"
   ],
   "deltaPatches": [
+    {
+      "format": "HGDP1",
+      "fromVersion": "2.1.0",
+      "fromVersionCode": 201,
+      "fromSha256": "b8aa902aa76c2e08f8052ec1a373edaede2e10710eea796a6948b69b67557b74",
+      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-pc-v2.1.0-to-v2.1.1.hgpatch",
+      "patchSize": 11756632,
+      "patchSha256": "e9620277371ad28f05b28cfde525a68ec3b63fcc427d2a25ffcdf8d33043f583",
+      "savedPct": 27.21
+    },
     {
       "format": "HGDP1",
       "fromVersion": "2.0.9",
       "fromVersionCode": 200,
       "fromSha256": "ed89398062aaa22f7787d37c63bd29995cb75d0a15f8aef59e3f28c36b1ea9ec",
-      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-pc-v2.0.9-to-v2.1.0.hgpatch",
-      "patchSize": 11619586,
-      "patchSha256": "1386547498b1092c7fa04323a28b521ef9ddd47b4bcec6392c3cbabdf49279e8",
-      "savedPct": 27.84
+      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-pc-v2.0.9-to-v2.1.1.hgpatch",
+      "patchSize": 11774808,
+      "patchSha256": "d8de8ad2db80da0b1cc1ffb410c93c9dbf43583d2efee29a9f9734409b5ed758",
+      "savedPct": 27.1
     }
   ],
-  "fileName": "和光-pc-v2.1.0.exe",
-  "changelog": "1. 全面修复电脑端连点器热键、按住连点与多窗聚焦异常：\n   - 彻底修复鼠标侧键/中键与键盘热键按住连点被窗口失焦打断、启动首窗未显式点击焦点时静默不响应、经典版下拉框配置不保存及系统级急停热键失效等全部连点问题，现代界面与经典界面双外观同步生效。\n2. 全面修复 QQ 扫码凭证频繁触发安全提醒与短时过期问题：\n   - 彻底修正设备标识与静默续期频率策略，坚持一机一固定可信设备身份，移除多余高频后台探活并加入风控与异常自动冷却保护，不再反复撞包触发安全中心风控提醒，大幅延长免扫码有效期；同步加固云端签名容灾链路。\n3. 全面修复电脑端脚本图标加载与活跃榜统计异常：\n   - 全面修复第三方脚本悬浮图标、图片资源加载异常及弹窗/切页/最小化期间活跃榜漏统计问题，进游即实时稳定累计活跃。\n4. 经典界面与现代界面双外观同步升级：\n   - 完整保留经典界面与现代界面双外观无缝切换，优化原生文件选择器与多开启动速度；沿用原官方数字签名，100% 兼容旧版本与直连高速无感覆盖升级。",
-  "fileSize": 16103224,
-  "sha256": "b8aa902aa76c2e08f8052ec1a373edaede2e10710eea796a6948b69b67557b74",
-  "generatedAt": "2026-12-30T04:41:09Z"
+  "fileName": "和光-pc-v2.1.1.exe",
+  "changelog": "1. 修复电脑端启动闪退无法打开主窗口的问题：\n   - 彻底修复存量账号列表中包含中文或特殊符号昵称时，新版启动自动去重引发的异常退出问题，覆盖安装后即可秒开主界面。\n2. 多开运行稳定性与网络链路优化：\n   - 优化多窗口并行运行时的内存资源调度与本地服务通道稳定性，升级云端双线路自动容灾与后台状态同步，长时间多开挂机与高负载对战更稳更流畅。\n3. 完整保留 v2.1.0 全部功能与体验优化：\n   - 保留连点器热键与按住连点修复、QQ 扫码稳定性优化、脚本图标加载修复及活跃榜统计修复；沿用原官方数字签名，支持旧版本一键覆盖与极速增量升级。",
+  "fileSize": 16151272,
+  "sha256": "afa20c513fd69eb2147b315e9375cd67723e015c770c7d7b5724dc76a121093f",
+  "generatedAt": "2026-12-30T07:18:50Z"
 }

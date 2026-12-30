@@ -1,33 +1,33 @@
 {
-  "latestVersion": "5.1.25",
-  "latestVersionCode": 343,
+  "latestVersion": "5.1.26",
+  "latestVersionCode": 344,
   "minVersionCode": 1,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.25/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.25.APK",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.26/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.26.APK",
   "cdnDownloadUrls": [
-    "https://al.yuanxing.icu/dl/android/heguang-android-v5.1.25.apk"
+    "https://al.yuanxing.icu/dl/android/heguang-android-v5.1.26.apk"
   ],
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.25/heguang-android-v5.1.25.apk"
+    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.26/heguang-android-v5.1.26.apk"
   ],
   "deltaPatches": [
     {
       "format": "HGDP1",
-      "fromVersion": "5.1.24",
-      "fromVersionCode": 342,
-      "fromSha256": "2bbf579c6258dd69a1c0386a350d6cf1e8895786f1b2e273350f8359fc2c982b",
-      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-android-v5.1.24-to-v5.1.25.hgpatch",
-      "patchSize": 17265555,
-      "patchSha256": "5cf790dfdb7bf5dba0fb8c272cc78e0b050524f1e3969e8e4f328633eac9cf00",
-      "savedPct": 32.14
+      "fromVersion": "5.1.25",
+      "fromVersionCode": 343,
+      "fromSha256": "7c90e3f6d76da198245bac8ed3d6f485cfc7c9a1aaa66771379cddf5bd366f96",
+      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-android-v5.1.25-to-v5.1.26.hgpatch",
+      "patchSize": 16392714,
+      "patchSha256": "07a2519d6df4721a10e846801f8d09666f4cd8bcb2c32287676b627f182dd9e3",
+      "savedPct": 35.56
     }
   ],
-  "apkFileName": "和光安卓-v5.1.25.APK",
-  "changelog": "1. 修复苹果端更新后本地导入脚本偶发消失失效问题：\n   - 彻底加固本地脚本持久化存储与升级迁移机制，支持版本覆盖更新后自动保留并兼容迁移历史本地脚本，无需每次更新后删除重导；同步按构建版本自动隔离刷新已编译脚本缓存，避免旧版缓存干扰。\n2. 修复部分设备登录与群控/多开游玩未计入活跃榜问题：\n   - 修复安卓群控模式、独立图形进程机型及部分设备登录活跃未及时计入活跃榜的问题，实时准确同步前台真实在玩状态，同时保持防挂机虚增策略。\n3. 帧率流畅度、重脚本错峰注入与加载速度深度优化：\n   - 优化大型第三方脚本阶梯错峰注入、预热与 GM 键值高频读取缓存，显著降低进游瞬时卡顿；\n   - 优化鸿蒙/卓易通高刷兼容、全屏胶囊恢复、图片/资源流解码与启动首帧加载链路，切后台回前台及高负载场景更丝滑稳定。\n4. 登录体验与账号兼容全面增强：\n   - 优化账号解析导入速度、QQ 扫码登录容错重试及脚本市场同步效率；本次为非强制可选更新，沿用原正式版签名，支持直接覆盖无感升级，100% 兼容旧版本与直连极速预下载秒装。",
-  "apkSize": 25442263,
-  "sha256": "7c90e3f6d76da198245bac8ed3d6f485cfc7c9a1aaa66771379cddf5bd366f96",
-  "generatedAt": "2026-12-30T02:32:54Z",
+  "apkFileName": "和光安卓-v5.1.26.APK",
+  "changelog": "1. 全面修复 QQ 扫码凭证触发安全提醒与短时过期问题：\n   - 彻底修正设备标识规范与静默续期频率策略，坚持一机一固定可信设备身份，移除前台切屏高频探活并加入风控与异常自动冷却保护，不再反复重试触发安全中心风控提醒，显著延长免扫码授权有效期；同步加固云端容灾服务。\n2. 全面修复苹果端更新后本地导入脚本丢失失效与部分设备不计入活跃榜问题：\n   - 加固苹果端本地脚本持久化与升级自动迁移，覆盖升级不再丢脚本；同步修复安卓群控、独立图形进程机型及部分设备登录活跃未及时计入活跃榜的问题。\n3. 帧率流畅度与重脚本加载深度优化：\n   - 优化大型脚本错峰注入、鸿蒙/卓易通高刷兼容、全屏胶囊恢复与游戏画面资源加载速度，前后台切换及高负载对战更流畅稳定。\n4. 兼容性说明：\n   - 本次为非强制可选更新，沿用原正式版签名，支持直接覆盖无感升级，100% 兼容旧版本与直连极速增量更新。",
+  "apkSize": 25438167,
+  "sha256": "937c47c04b73695b636403a967b41a0af303a3230c6ee8dae4619e7522709878",
+  "generatedAt": "2026-12-30T03:56:37Z",
   "iosLatestVersion": "3.4.4",
-  "iosLatestVersionCode": 254,
+  "iosLatestVersionCode": 255,
   "iosFileName": "和光ios-v3.4.4.ipa",
-  "iosGeneratedAt": "2026-12-29T14:57:54Z"
+  "iosGeneratedAt": "2026-12-30T03:56:37Z"
 }

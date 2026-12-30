@@ -1,29 +1,29 @@
 {
-  "latestVersion": "2.0.9",
-  "latestVersionCode": 200,
+  "latestVersion": "2.1.0",
+  "latestVersionCode": 201,
   "minVersionCode": 0,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v2.0.9/%E5%92%8C%E5%85%89-pc-v2.0.9.exe",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v2.1.0/%E5%92%8C%E5%85%89-pc-v2.1.0.exe",
   "cdnDownloadUrls": [
-    "https://al.yuanxing.icu/dl/pc/heguang-pc-v2.0.9.exe"
+    "https://al.yuanxing.icu/dl/pc/heguang-pc-v2.1.0.exe"
   ],
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.0.9/heguang-pc-v2.0.9.exe"
+    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.1.0/heguang-pc-v2.1.0.exe"
   ],
   "deltaPatches": [
     {
       "format": "HGDP1",
-      "fromVersion": "2.0.8",
-      "fromVersionCode": 199,
-      "fromSha256": "d4db6cb424234fbd5401e352fdd3068a4e5923ec2194c192b46419485afb8203",
-      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-pc-v2.0.8-to-v2.0.9.hgpatch",
-      "patchSize": 11607013,
-      "patchSha256": "e60f96a3c369f525bd183a5a2e7db86990a6d489e78cbb7811dbe0072913ce0b",
-      "savedPct": 27.81
+      "fromVersion": "2.0.9",
+      "fromVersionCode": 200,
+      "fromSha256": "ed89398062aaa22f7787d37c63bd29995cb75d0a15f8aef59e3f28c36b1ea9ec",
+      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-pc-v2.0.9-to-v2.1.0.hgpatch",
+      "patchSize": 11619586,
+      "patchSha256": "1386547498b1092c7fa04323a28b521ef9ddd47b4bcec6392c3cbabdf49279e8",
+      "savedPct": 27.84
     }
   ],
-  "fileName": "和光-pc-v2.0.9.exe",
-  "changelog": "1. QQ 扫码登录与免扫凭证稳定性全面升级：\n   - 全面升级电脑端 QQ 扫码与免扫长效保持机制，消除瞬时网络抖动、杀毒软件短暂占用文件等导致的误判过期，大幅延长凭证可用时长、减少重复扫码；\n   - 优化本地凭据内存缓存与启动静默保活，同步接入云端双线路容灾加速，多开切号、刷新角色与进游校验更快更稳。\n2. 网页游戏点击兼容与纯净诊断支持：\n   - 修复电脑端游戏画面兼容脚本中偶发空引用异常，并同步支持只读点击现场取证与纯净诊断开关，便于精准排查极端环境下的画面点击异常。\n3. 经典界面与现代界面完整保留与全栈同步：\n   - 完整保留经典界面与现代界面双外观无缝切换，同步配套云端服务与工具脚本性能升级；\n   - 沿用原官方数字签名，100% 兼容旧版本与直连高速无感覆盖升级。",
-  "fileSize": 16077888,
-  "sha256": "ed89398062aaa22f7787d37c63bd29995cb75d0a15f8aef59e3f28c36b1ea9ec",
-  "generatedAt": "2026-12-29T14:57:54Z"
+  "fileName": "和光-pc-v2.1.0.exe",
+  "changelog": "1. 全面修复电脑端连点器热键、按住连点与多窗聚焦异常：\n   - 彻底修复鼠标侧键/中键与键盘热键按住连点被窗口失焦打断、启动首窗未显式点击焦点时静默不响应、经典版下拉框配置不保存及系统级急停热键失效等全部连点问题，现代界面与经典界面双外观同步生效。\n2. 全面修复 QQ 扫码凭证频繁触发安全提醒与短时过期问题：\n   - 彻底修正设备标识与静默续期频率策略，坚持一机一固定可信设备身份，移除多余高频后台探活并加入风控与异常自动冷却保护，不再反复撞包触发安全中心风控提醒，大幅延长免扫码有效期；同步加固云端签名容灾链路。\n3. 全面修复电脑端脚本图标加载与活跃榜统计异常：\n   - 全面修复第三方脚本悬浮图标、图片资源加载异常及弹窗/切页/最小化期间活跃榜漏统计问题，进游即实时稳定累计活跃。\n4. 经典界面与现代界面双外观同步升级：\n   - 完整保留经典界面与现代界面双外观无缝切换，优化原生文件选择器与多开启动速度；沿用原官方数字签名，100% 兼容旧版本与直连高速无感覆盖升级。",
+  "fileSize": 16103224,
+  "sha256": "b8aa902aa76c2e08f8052ec1a373edaede2e10710eea796a6948b69b67557b74",
+  "generatedAt": "2026-12-30T04:41:09Z"
 }

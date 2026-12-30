@@ -1,31 +1,31 @@
 {
-  "latestVersion": "5.1.24",
-  "latestVersionCode": 342,
+  "latestVersion": "5.1.25",
+  "latestVersionCode": 343,
   "minVersionCode": 1,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.24/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.24.APK",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.25/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.25.APK",
   "cdnDownloadUrls": [
-    "https://al.yuanxing.icu/dl/android/heguang-android-v5.1.24.apk"
+    "https://al.yuanxing.icu/dl/android/heguang-android-v5.1.25.apk"
   ],
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.24/heguang-android-v5.1.24.apk"
+    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.25/heguang-android-v5.1.25.apk"
   ],
   "deltaPatches": [
     {
       "format": "HGDP1",
-      "fromVersion": "5.1.23",
-      "fromVersionCode": 341,
-      "fromSha256": "5783f49632d6876344816bd6f2e2101695b3999f127865eef3a24f208e7bbfa9",
-      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-android-v5.1.23-to-v5.1.24.hgpatch",
-      "patchSize": 16794979,
-      "patchSha256": "8d9fcbf2f177c462a61f33859d910777d4dc9a9b9244802a8af8058f8f90d779",
-      "savedPct": 33.98
+      "fromVersion": "5.1.24",
+      "fromVersionCode": 342,
+      "fromSha256": "2bbf579c6258dd69a1c0386a350d6cf1e8895786f1b2e273350f8359fc2c982b",
+      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-android-v5.1.24-to-v5.1.25.hgpatch",
+      "patchSize": 17265555,
+      "patchSha256": "5cf790dfdb7bf5dba0fb8c272cc78e0b050524f1e3969e8e4f328633eac9cf00",
+      "savedPct": 32.14
     }
   ],
-  "apkFileName": "和光安卓-v5.1.24.APK",
-  "changelog": "1. 修复苹果端发热/低电量状态切换闪退问题：\n   - 修复部分苹果机型在运行游戏期间触发系统温控或电量状态变化时偶发闪退的问题，同步加固多处系统回调的线程安全性与游戏槽位并发保护，长时间挂机与切后台更稳定。\n2. QQ 扫码登录与免扫长效保持全面升级：\n   - 全面重构 QQ 扫码登录与免扫凭证续期链路，消除网络瞬断或短暂波动导致的误判过期，显著延长免扫有效周期、减少反复重新扫码；\n   - 优化本地凭据读写缓存与静默保活节奏，同时升级云端双线路容灾加速，高峰期扫码登录、切号换票与进游验证响应更快更稳。\n3. 安卓端新增零干扰点击现场取证工具：\n   - 控制台与全屏右上角胶囊菜单均新增「抓拍点击现场」一键取证入口，并新增「纯净诊断模式」开关，只读记录触控全链路与页面状态，便于偶发点击异常时快速精准定位问题且零干扰正常操作。\n4. 配套脚本与全端同步升级：\n   - 云端服务及配套工具脚本同步完成并发性能与流畅度升级；本次为非强制可选更新，沿用原正式版签名，支持直接覆盖无感升级，100% 兼容旧版本与高速直连预下载秒装。",
-  "apkSize": 25438167,
-  "sha256": "2bbf579c6258dd69a1c0386a350d6cf1e8895786f1b2e273350f8359fc2c982b",
-  "generatedAt": "2026-12-29T14:57:54Z",
+  "apkFileName": "和光安卓-v5.1.25.APK",
+  "changelog": "1. 修复苹果端更新后本地导入脚本偶发消失失效问题：\n   - 彻底加固本地脚本持久化存储与升级迁移机制，支持版本覆盖更新后自动保留并兼容迁移历史本地脚本，无需每次更新后删除重导；同步按构建版本自动隔离刷新已编译脚本缓存，避免旧版缓存干扰。\n2. 修复部分设备登录与群控/多开游玩未计入活跃榜问题：\n   - 修复安卓群控模式、独立图形进程机型及部分设备登录活跃未及时计入活跃榜的问题，实时准确同步前台真实在玩状态，同时保持防挂机虚增策略。\n3. 帧率流畅度、重脚本错峰注入与加载速度深度优化：\n   - 优化大型第三方脚本阶梯错峰注入、预热与 GM 键值高频读取缓存，显著降低进游瞬时卡顿；\n   - 优化鸿蒙/卓易通高刷兼容、全屏胶囊恢复、图片/资源流解码与启动首帧加载链路，切后台回前台及高负载场景更丝滑稳定。\n4. 登录体验与账号兼容全面增强：\n   - 优化账号解析导入速度、QQ 扫码登录容错重试及脚本市场同步效率；本次为非强制可选更新，沿用原正式版签名，支持直接覆盖无感升级，100% 兼容旧版本与直连极速预下载秒装。",
+  "apkSize": 25442263,
+  "sha256": "7c90e3f6d76da198245bac8ed3d6f485cfc7c9a1aaa66771379cddf5bd366f96",
+  "generatedAt": "2026-12-30T02:32:54Z",
   "iosLatestVersion": "3.4.4",
   "iosLatestVersionCode": 254,
   "iosFileName": "和光ios-v3.4.4.ipa",

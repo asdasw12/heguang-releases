@@ -1,33 +1,33 @@
 {
-  "latestVersion": "5.1.27",
-  "latestVersionCode": 345,
+  "latestVersion": "5.1.28",
+  "latestVersionCode": 346,
   "minVersionCode": 1,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.27/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.27.APK",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.28/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.28.APK",
   "cdnDownloadUrls": [
-    "https://al.yuanxing.icu/dl/android/heguang-android-v5.1.27.apk"
+    "https://al.yuanxing.icu/dl/android/heguang-android-v5.1.28.apk"
   ],
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.27/heguang-android-v5.1.27.apk"
+    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.28/heguang-android-v5.1.28.apk"
   ],
   "deltaPatches": [
     {
       "format": "HGDP1",
-      "fromVersion": "5.1.26",
-      "fromVersionCode": 344,
-      "fromSha256": "937c47c04b73695b636403a967b41a0af303a3230c6ee8dae4619e7522709878",
-      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-android-v5.1.26-to-v5.1.27.hgpatch",
-      "patchSize": 16807765,
-      "patchSha256": "34c588508dd6b99532218fc9043c74c7adf4a49f474a56ed54adde3ce86ccc6f",
-      "savedPct": 34.24
+      "fromVersion": "5.1.27",
+      "fromVersionCode": 345,
+      "fromSha256": "1fc2ffd345ac10b2f8e1c3b3de951a3ccecd0b93bd998a554f0b609df8d91a80",
+      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-android-v5.1.27-to-v5.1.28.hgpatch",
+      "patchSize": 16517588,
+      "patchSha256": "fb1e2e995b72b5bc37129bb1019a07fe5248be80772bac16ef79be67230a8a68",
+      "savedPct": 35.4
     }
   ],
-  "apkFileName": "和光安卓-v5.1.27.APK",
-  "changelog": "1. 长时游玩与高负载场景稳定性全面升级：\n   - 优化客户端底层运行环境与内存资源调度机制，进一步提升长时间在线及高负载对战场景下的运行流畅度与页面稳定性。\n2. 网络链路容灾与云端配置同步优化：\n   - 升级双线路自动容灾切换与后台轻量化状态同步，弱网环境及前后台切屏重连恢复更快，减少对战过程中的连接抖动。\n3. 完整保留 v5.1.26 全部核心优化：\n   - 完整保留 QQ 扫码授权续期稳定性修复、苹果端更新本地脚本防丢保护、活跃榜全场景计入、重脚本错峰加载与高刷适配优化。\n4. 兼容性说明：\n   - 本次为非强制可选更新，沿用原正式版签名，支持直接覆盖无感升级，100% 兼容旧版本与极速增量更新。",
-  "apkSize": 25561047,
-  "sha256": "1fc2ffd345ac10b2f8e1c3b3de951a3ccecd0b93bd998a554f0b609df8d91a80",
-  "generatedAt": "2026-12-30T07:14:25Z",
+  "apkFileName": "和光安卓-v5.1.28.APK",
+  "changelog": "1. 安卓多进程与独立游戏宿主运行稳定性升级：\n   - 优化独立游戏进程及群控多开场景下的本地服务通道与跨模块状态同步，进一步提升长时间在线与高负载对战时的页面响应稳定性。\n2. 启动期云端配置同步与网络容错优化：\n   - 优化启动首屏网络重连与时钟自动校准机制，弱网环境及切屏恢复时数据同步更及时、连接更稳定。\n3. 完整保留 v5.1.27 全部核心优化：\n   - 保留天玑等高刷机型渲染适配、QQ 扫码续期稳定性修复、苹果端本地脚本保护与极速增量更新支持。\n4. 兼容性说明：\n   - 本次为非强制可选更新，沿用原正式版签名，支持直接覆盖无感升级，100% 兼容旧版本与极速增量补丁。",
+  "apkSize": 25569239,
+  "sha256": "e67318fed122e064cdacf8683cd8199a33dcf41302f8eb5d3ddeb15f1f0a350e",
+  "generatedAt": "2026-12-30T08:59:10Z",
   "iosLatestVersion": "3.4.4",
   "iosLatestVersionCode": 256,
   "iosFileName": "和光ios-v3.4.4.ipa",
-  "iosGeneratedAt": "2026-12-30T07:16:57Z"
+  "iosGeneratedAt": "2026-12-30T08:59:10Z"
 }

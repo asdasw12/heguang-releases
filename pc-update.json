@@ -1,14 +1,39 @@
 {
-  "latestVersion": "2.1.3",
-  "latestVersionCode": 204,
+  "latestVersion": "2.1.4",
+  "latestVersionCode": 205,
   "minVersionCode": 0,
-  "downloadUrl": "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.1.3/heguang-pc-v2.1.3.exe",
-  "fileName": "和光-pc-v2.1.3.exe",
-  "changelog": "1. 百窗多开流畅度与轻量化重构：\r\n   - 深度精简桌面端冗余模块与前端重复资源，安装包与内存占用显著下降，完整保留新版与经典双界面自由切换。\r\n   - 优化控制面版本增量同步、预热槽休眠调度与共享静态缓存，大幅降低多窗口挂机时的 CPU 与显存开销。\r\n2. 桌面端交互与稳定性全面修复：\r\n   - 修复游戏窗滚轮事件转发、页面刷新后侧栏与账号列表滚动回弹、批量脚本开关覆盖记忆以及多分组顶栏滚轮切换体验。\r\n   - 提升杀软/系统安全组件环境下的运行兼容性，完善配置读写容错与异常恢复机制，杜绝异常状态下的本地数据丢失。\r\n3. 协议与云端协同升级：\r\n   - 同步升级三端一致的登录、脚本运行环境与任务中心新开关，支持 10 阵型与更稳定的盐场/蟠桃多开体验；沿用原官方数字签名，支持一键覆盖升级。\r\n",
-  "fileSize": 10976432,
-  "sha256": "841583fcccba34679e99e3a6bbcf34fc152f2773e54050adbfc0f6e47c32138a",
-  "generatedAt": "2026-12-31T08:47:33Z",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v2.1.4/%E5%92%8C%E5%85%89-pc-v2.1.4.exe",
+  "cdnDownloadUrls": [
+    "https://al.yuanxing.icu/dl/pc/heguang-pc-v2.1.4.exe"
+  ],
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.1.3/heguang-pc-v2.1.3.exe"
-  ]
+    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.1.4/heguang-pc-v2.1.4.exe"
+  ],
+  "deltaPatches": [
+    {
+      "format": "HGDP1",
+      "fromVersion": "2.1.3",
+      "fromVersionCode": 204,
+      "fromSha256": "841583fcccba34679e99e3a6bbcf34fc152f2773e54050adbfc0f6e47c32138a",
+      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-pc-v2.1.3-to-v2.1.4.hgpatch",
+      "patchSize": 6560239,
+      "patchSha256": "bebe3e35b55f846c9f367fa2530ea20fe361bcbb0b50167cf487ab2bb36f3d33",
+      "savedPct": 40.33
+    },
+    {
+      "format": "HGDP1",
+      "fromVersion": "2.1.2",
+      "fromVersionCode": 203,
+      "fromSha256": "330ca16cbef5010a93751586b9782bb03d3aab2df1979e69884bb59d11f40a79",
+      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-pc-v2.1.2-to-v2.1.4.hgpatch",
+      "patchSize": 6551733,
+      "patchSha256": "8b3ab8d0784ad1a4d8280a55d8f7036890bf4eda6f8e009499354c61930e0453",
+      "savedPct": 40.4
+    }
+  ],
+  "fileName": "和光-pc-v2.1.4.exe",
+  "changelog": "1. 账号列表显示、导入刷新与重启防丢号紧急修复：\n   - 修复 v2.1.3 更新后账号列表不显示及新导入账号不刷新的本地通信鉴权问题，升级后已有账号与新导入账号立即完整显示；\n   - 修复软件大退重启后同凭证未记区服、同名不同号或多区同文件账号被误合并导致账号数减少（如 11 号变 9 号）的问题；\n   - 补齐启动页、卸载落盘与本地推关后台计算核的内部通信鉴权透传，退出保存更可靠。\n2. 应用宝扫码登录协议全面修复与升级：\n   - 同步适配最新 PC 应用宝官方设备标识签发、订阅上线登记与授权回调流程，大幅提升应用宝账号扫码成功率与凭证续期稳定性。\n3. 盐场与蟠桃云端脚本体验优化：\n   - 同步升级云端加载器与服务端单流解码兼容性，修复部分环境加载异常，多开运行更稳更流畅；延续原官方数字签名，支持一键覆盖升级。",
+  "fileSize": 10993552,
+  "sha256": "fc894f9246f1db9fc19ca732f5241cd2098cef5a593e94a45f0666389f3fef36",
+  "generatedAt": "2026-12-31T10:45:08Z"
 }

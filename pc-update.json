@@ -1,39 +1,14 @@
 {
-  "latestVersion": "2.1.2",
-  "latestVersionCode": 203,
+  "latestVersion": "2.1.3",
+  "latestVersionCode": 204,
   "minVersionCode": 0,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v2.1.2/%E5%92%8C%E5%85%89-pc-v2.1.2.exe",
-  "cdnDownloadUrls": [
-    "https://al.yuanxing.icu/dl/pc/heguang-pc-v2.1.2.exe"
-  ],
+  "downloadUrl": "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.1.3/heguang-pc-v2.1.3.exe",
+  "fileName": "和光-pc-v2.1.3.exe",
+  "changelog": "1. 百窗多开流畅度与轻量化重构：\r\n   - 深度精简桌面端冗余模块与前端重复资源，安装包与内存占用显著下降，完整保留新版与经典双界面自由切换。\r\n   - 优化控制面版本增量同步、预热槽休眠调度与共享静态缓存，大幅降低多窗口挂机时的 CPU 与显存开销。\r\n2. 桌面端交互与稳定性全面修复：\r\n   - 修复游戏窗滚轮事件转发、页面刷新后侧栏与账号列表滚动回弹、批量脚本开关覆盖记忆以及多分组顶栏滚轮切换体验。\r\n   - 提升杀软/系统安全组件环境下的运行兼容性，完善配置读写容错与异常恢复机制，杜绝异常状态下的本地数据丢失。\r\n3. 协议与云端协同升级：\r\n   - 同步升级三端一致的登录、脚本运行环境与任务中心新开关，支持 10 阵型与更稳定的盐场/蟠桃多开体验；沿用原官方数字签名，支持一键覆盖升级。\r\n",
+  "fileSize": 10976432,
+  "sha256": "841583fcccba34679e99e3a6bbcf34fc152f2773e54050adbfc0f6e47c32138a",
+  "generatedAt": "2026-12-31T08:47:33Z",
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.1.2/heguang-pc-v2.1.2.exe"
-  ],
-  "deltaPatches": [
-    {
-      "format": "HGDP1",
-      "fromVersion": "2.1.1",
-      "fromVersionCode": 202,
-      "fromSha256": "afa20c513fd69eb2147b315e9375cd67723e015c770c7d7b5724dc76a121093f",
-      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-pc-v2.1.1-to-v2.1.2.hgpatch",
-      "patchSize": 11764726,
-      "patchSha256": "f3e9b3989e2664c49bba5a94ed2ef2c951443bab06ddc7ac86cb6a7b3e3bc047",
-      "savedPct": 27.17
-    },
-    {
-      "format": "HGDP1",
-      "fromVersion": "2.1.0",
-      "fromVersionCode": 201,
-      "fromSha256": "b8aa902aa76c2e08f8052ec1a373edaede2e10710eea796a6948b69b67557b74",
-      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-pc-v2.1.0-to-v2.1.2.hgpatch",
-      "patchSize": 11759980,
-      "patchSha256": "dfa853fc144a0fc88bfd85cf8f2dba70ade0e9496871c5adcc239dec72d82424",
-      "savedPct": 27.2
-    }
-  ],
-  "fileName": "和光-pc-v2.1.2.exe",
-  "changelog": "1. 桌面端启动与云端配置实时同步优化：\n   - 优化主窗口与本地代理服务的启动协同顺序及首屏云端状态同步机制，提升启动响应速度与时钟自动校准容错能力。\n2. 多开长时稳定性与网络链路优化：\n   - 优化多窗口并行运行下的内存与本地回环通道稳定性，进一步减少高负载对战与长时间挂机期间的连接波动。\n3. 完整保留 v2.1.1 全部修复与体验优化：\n   - 保留中文/特殊符号昵称账号启动修复、连点器热键修复、QQ 扫码稳定性优化与脚本图标修复；沿用原官方数字签名，支持一键覆盖与极速增量升级。",
-  "fileSize": 16154656,
-  "sha256": "330ca16cbef5010a93751586b9782bb03d3aab2df1979e69884bb59d11f40a79",
-  "generatedAt": "2026-12-30T09:00:08Z"
+    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.1.3/heguang-pc-v2.1.3.exe"
+  ]
 }

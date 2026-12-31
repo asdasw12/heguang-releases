@@ -1,31 +1,31 @@
 {
-  "latestVersion": "5.1.29",
-  "latestVersionCode": 347,
+  "latestVersion": "5.1.30",
+  "latestVersionCode": 348,
   "minVersionCode": 1,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.29/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.29.APK",
+  "downloadUrl": "https://gitee.com/xingchi-st/heguang/releases/download/v5.1.30/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.30.APK",
   "cdnDownloadUrls": [
-    "https://al.yuanxing.icu/dl/android/heguang-android-v5.1.29.apk"
+    "https://al.yuanxing.icu/dl/android/heguang-android-v5.1.30.apk"
   ],
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.29/heguang-android-v5.1.29.apk"
+    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.30/heguang-android-v5.1.30.apk"
   ],
   "deltaPatches": [
     {
       "format": "HGDP1",
-      "fromVersion": "5.1.28",
-      "fromVersionCode": 346,
-      "fromSha256": "e67318fed122e064cdacf8683cd8199a33dcf41302f8eb5d3ddeb15f1f0a350e",
-      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-android-v5.1.28-to-v5.1.29.hgpatch",
-      "patchSize": 16427581,
-      "patchSha256": "93bc33c0d2e1c3ac1857eb560c4e744af0152c9671effa7a0fdeeca2293fec8c",
-      "savedPct": 35.77
+      "fromVersion": "5.1.29",
+      "fromVersionCode": 347,
+      "fromSha256": "0691996a1e7b2461137ddf8d1f81ae74d91b5ba18976100c9e000378ccc3b23b",
+      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-android-v5.1.29-to-v5.1.30.hgpatch",
+      "patchSize": 16959323,
+      "patchSha256": "f88c0d093be9bd2c00bd477e088d8a27b5394c3201b5e8bb7cd87898e3383568",
+      "savedPct": 9.51
     }
   ],
-  "apkFileName": "和光安卓-v5.1.29.APK",
-  "changelog": "1. 安卓设备独立身份标识升级（全自动无感迁移）：\n   - 升级安卓端设备唯一标识生成方案，同品牌同机型手机拥有完全独立的设备标识，彻底杜绝同机型设备冲突及盐场/蟠桃锁头跨卡误绑问题。\n   - 覆盖安装升级后自动完成旧版设备码、本地登录态及已下载市场脚本的无损平滑迁移，无需重新输入卡密或重新下载脚本。\n2. 盐场与蟠桃锁头授权安全加固：\n   - 优化锁头快捷免密授权流程，杜绝无权限/过期卡密异常回退跨卡绑定的隐患，提升多角色管理安全性与授权稳定性。\n3. 完整保留 v5.1.28 全部核心优化：\n   - 保留安卓多进程宿主稳定性提升、启动首屏网络容错与时钟校准、天玑高刷机型渲染适配、QQ 扫码续期优化及极速增量更新支持。\n4. 兼容性说明：\n   - 本次为非强制可选更新，沿用原正式版签名，支持直接覆盖无感升级，100% 兼容旧版本与极速增量补丁。",
-  "apkSize": 25577431,
-  "sha256": "0691996a1e7b2461137ddf8d1f81ae74d91b5ba18976100c9e000378ccc3b23b",
-  "generatedAt": "2026-12-30T14:19:29Z",
+  "apkFileName": "和光安卓-v5.1.30.APK",
+  "changelog": "1. 极致轻量化与流畅度全面升级：\n   - 优化安装包体积结构与核心运行资源调度，安装包显著瘦身，启动与页面切换更轻快流畅。\n   - 优化多开切换、后台挂机帧率调度与长时内存回收机制，长时间运行更省电、更稳定；全面适配横屏/折叠屏安全区避让。\n2. iOS 后台保活与本地自动推关上线：\n   - 启用更高内存配额与后台现场极速复原机制，切回应用自动续接挂机场景，大幅减少长时间切后台后重登困扰。\n   - iOS 端新增原生本地自动推关与纯黑 OLED 防烧屏省电模式，游戏窗口切入时自动毫秒级让行。\n3. 登录协议与任务中心全面修复：\n   - 同步更新应用宝/微信/QQ/抖音登录通道与凭证续期机制，大幅提升账号登录成功率与凭证稳定性。\n   - 任务中心新增「周五日常 12 点后执行」「盐罐领取奖励」等独立开关，修复多账号切换保存并发冲突与阵型上限限制。\n4. 盐场与蟠桃体验升级：\n   - 盐场与蟠桃规则引擎深度统一，优化目标响应延迟与残阵/高战规则协同，整体响应更迅捷稳定。\n5. 兼容性说明：\n   - 卡密页新增「自助换绑本机（不影响电脑端）」快捷入口；本次为非强制可选更新，沿用原官方签名，支持直接覆盖无感升级。",
+  "apkSize": 18740624,
+  "sha256": "7facbec3a8737c4a7dc7d047f9b4832fd17b6d00b00199a65b898b1441767e27",
+  "generatedAt": "2026-12-31T08:07:26Z",
   "iosLatestVersion": "3.4.4",
   "iosLatestVersionCode": 258,
   "iosFileName": "和光ios-v3.4.4.ipa",

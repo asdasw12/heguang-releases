@@ -1,22 +1,33 @@
 {
-  "latestVersion": "5.1.31",
-  "latestVersionCode": 349,
+  "latestVersion": "5.1.32",
+  "latestVersionCode": 350,
   "minVersionCode": 1,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.31/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.31.APK",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.32/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.32.APK",
   "cdnDownloadUrls": [
-    "https://al.yuanxing.icu/dl/android/heguang-android-v5.1.31.apk"
+    "https://al.yuanxing.icu/dl/android/heguang-android-v5.1.32.apk"
   ],
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.31/heguang-android-v5.1.31.apk"
+    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.32/heguang-android-v5.1.32.apk"
   ],
-  "deltaPatches": [],
-  "apkFileName": "和光安卓-v5.1.31.APK",
-  "changelog": "1. 应用宝扫码登录协议全面修复与升级：\n   - 同步适配最新 PC 应用宝官方设备标识签发、订阅上线登记与授权回调协议，显著降低扫码异常拦截，大幅提升应用宝账号首次扫码与后续凭证续期稳定性。\n2. 盐场与蟠桃加载稳定性升级：\n   - 优化盐场与蟠桃云端加载器及传输解码兼容性，修复部分环境下加载失败问题并完善异常提示，体验更顺畅。\n3. 全端轻量化与体验延续：\n   - 保留安装包瘦身优化、iOS 后台保活与本地自动推关、横屏/折叠屏安全区避让以及任务中心新开关等全部升级。\n   - 本次为非强制可选更新，沿用原官方签名，支持直接覆盖无感升级。",
-  "apkSize": 18757008,
-  "sha256": "2ce654819ba067c8144a7a6b43bc76aae3b20fb6f9c3fa711b97992114bc3367",
-  "generatedAt": "2026-12-31T10:28:56Z",
+  "deltaPatches": [
+    {
+      "format": "HGDP1",
+      "fromVersion": "5.1.31",
+      "fromVersionCode": 349,
+      "fromSha256": "2ce654819ba067c8144a7a6b43bc76aae3b20fb6f9c3fa711b97992114bc3367",
+      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-android-v5.1.31-to-v5.1.32.hgpatch",
+      "patchSize": 15729218,
+      "patchSha256": "c29006d8e4b38ca63657ae6ee7ad214085be8b73d9547f1c627f7eebdc9cd24e",
+      "savedPct": 16.22
+    }
+  ],
+  "apkFileName": "和光安卓-v5.1.32.APK",
+  "changelog": "1. 应用宝扫码登录全面修复与极速出码：\n   - 同步接入最新应用宝双轨并行拉码与常驻在线订阅架构，打开即秒出二维码，彻底根除「获取二维码」长时间卡住及扫码确认后触发 `-105` 登录风险拦截的问题；\n   - 新增官方动态容灾通道与按会话原子换票机制，重新授权自动复用原设备标识，大幅提升首次扫码成功率与后续无感续期稳定性。\n2. iOS 字体与昵称符号显示全面修复：\n   - 恢复完整内置中文字库（完整覆盖常用简繁汉字、二级/扩展汉字与标点符号），彻底解决部分账号昵称中单个汉字变粗变黑、粗细不均（如「周瑜」「淞哥」）的问题；\n   - 优化 iOS 系统字体与特殊装饰符号回退链路，修复昵称前缀装饰字符显示问号方块 `[?]` 的异常。\n3. 体验与升级说明：\n   - 完整延续此前轻量化、iOS 后台保活与本地自动推关、双锁头加载优化及全端流畅度升级；\n   - 本次为非强制可选更新，沿用原官方签名，支持直接覆盖无感升级。",
+  "apkSize": 18773392,
+  "sha256": "ecdd6ccbf820700a66dedea0c591ec58b4489ac51af3b34376dfc770ca8f18e2",
+  "generatedAt": "2026-12-31T14:34:35Z",
   "iosLatestVersion": "3.4.4",
-  "iosLatestVersionCode": 262,
+  "iosLatestVersionCode": 263,
   "iosFileName": "和光ios-v3.4.4.ipa",
-  "iosGeneratedAt": "2026-12-30T17:26:43+08:00"
+  "iosGeneratedAt": "2026-12-31T14:34:35Z"
 }

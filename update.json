@@ -1,33 +1,33 @@
 {
-  "latestVersion": "5.1.32",
-  "latestVersionCode": 350,
+  "latestVersion": "5.1.33",
+  "latestVersionCode": 351,
   "minVersionCode": 1,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.32/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.32.APK",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.33/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.33.APK",
   "cdnDownloadUrls": [
-    "https://al.yuanxing.icu/dl/android/heguang-android-v5.1.32.apk"
+    "https://al.yuanxing.icu/dl/android/heguang-android-v5.1.33.apk"
   ],
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.32/heguang-android-v5.1.32.apk"
+    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.33/heguang-android-v5.1.33.apk"
   ],
   "deltaPatches": [
     {
       "format": "HGDP1",
-      "fromVersion": "5.1.31",
-      "fromVersionCode": 349,
-      "fromSha256": "2ce654819ba067c8144a7a6b43bc76aae3b20fb6f9c3fa711b97992114bc3367",
-      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-android-v5.1.31-to-v5.1.32.hgpatch",
-      "patchSize": 15729218,
-      "patchSha256": "c29006d8e4b38ca63657ae6ee7ad214085be8b73d9547f1c627f7eebdc9cd24e",
-      "savedPct": 16.22
+      "fromVersion": "5.1.32",
+      "fromVersionCode": 350,
+      "fromSha256": "ecdd6ccbf820700a66dedea0c591ec58b4489ac51af3b34376dfc770ca8f18e2",
+      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-android-v5.1.32-to-v5.1.33.hgpatch",
+      "patchSize": 17403617,
+      "patchSha256": "cecc2c2a77aaaf99d39701ae59f4db31ba932e8ac1dd9eeb0ee89b2911d8fdbf",
+      "savedPct": 11.21
     }
   ],
-  "apkFileName": "和光安卓-v5.1.32.APK",
-  "changelog": "1. 应用宝扫码登录全面修复与极速出码：\n   - 同步接入最新应用宝双轨并行拉码与常驻在线订阅架构，打开即秒出二维码，彻底根除「获取二维码」长时间卡住及扫码确认后触发 `-105` 登录风险拦截的问题；\n   - 新增官方动态容灾通道与按会话原子换票机制，重新授权自动复用原设备标识，大幅提升首次扫码成功率与后续无感续期稳定性。\n2. iOS 字体与昵称符号显示全面修复：\n   - 恢复完整内置中文字库（完整覆盖常用简繁汉字、二级/扩展汉字与标点符号），彻底解决部分账号昵称中单个汉字变粗变黑、粗细不均（如「周瑜」「淞哥」）的问题；\n   - 优化 iOS 系统字体与特殊装饰符号回退链路，修复昵称前缀装饰字符显示问号方块 `[?]` 的异常。\n3. 体验与升级说明：\n   - 完整延续此前轻量化、iOS 后台保活与本地自动推关、双锁头加载优化及全端流畅度升级；\n   - 本次为非强制可选更新，沿用原官方签名，支持直接覆盖无感升级。",
-  "apkSize": 18773392,
-  "sha256": "ecdd6ccbf820700a66dedea0c591ec58b4489ac51af3b34376dfc770ca8f18e2",
-  "generatedAt": "2026-12-31T14:34:35Z",
+  "apkFileName": "和光安卓-v5.1.33.APK",
+  "changelog": "1. 离线任务中心新增「存罐子模式」（囤罐保护 + 客厅自动单罐保满箱）：\n   - 收菜页新增正向主控开关「存罐子模式」，开启后代码级锁死禁止领取盐罐机器人仓库，仅保持机器人定时续跑，彻底杜绝囤货期误领；关闭前增加防误触二次确认弹窗，原有关闭领奖账号自动无损升级保护；\n   - 完美解决每日任务「收获 1 个任意盐罐（+15 活跃点）」冲突：默认采用「客厅自然收（0 金砖）」，自动按自家客厅 → 离线低战好友 → 俱乐部/免费推荐低包量漏斗寻找空铜罐，临时撤下机器人对应单槽、成熟后 0 砖收获并立即显式归还单槽，稳拿 100 活跃满档宝箱；\n   - 支持自由切换「客厅自然收·0砖 / 客厅秒收 / 仅存不收」、优先罐型、寻找范围、临近零点加速兜底与保留金砖底线；日常页实时联动「存罐中」标签与一键直达配置，总控页多号一眼识别「存罐中」状态，巡检自动代收成熟客厅罐并自愈断槽。\n2. 在线详情与稳定性修复：\n   - 安卓单号详情一键补差与盐罐机器人卡片同步接入存罐子模式保护，开启后自动取消「启动前先领取奖励」防误开；\n   - 包含 iOS 冷启动不再自动拉起上次账号修复，确保始终停留在账号中心由玩家自主选择，延续原官方签名支持直接无感覆盖升级。",
+  "apkSize": 19600784,
+  "sha256": "e186fedb33d1eed6a98c93614413cf99b298672158940a08b22f279249c547a1",
+  "generatedAt": "2027-01-02T03:24:59Z",
   "iosLatestVersion": "3.4.4",
-  "iosLatestVersionCode": 263,
+  "iosLatestVersionCode": 266,
   "iosFileName": "和光ios-v3.4.4.ipa",
-  "iosGeneratedAt": "2026-12-31T14:34:35Z"
+  "iosGeneratedAt": "2027-01-02T03:24:59Z"
 }

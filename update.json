@@ -1,33 +1,33 @@
 {
-  "latestVersion": "5.1.36",
-  "latestVersionCode": 354,
+  "latestVersion": "5.1.37",
+  "latestVersionCode": 355,
   "minVersionCode": 1,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.36/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.36.APK",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.37/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.37.APK",
   "cdnDownloadUrls": [
-    "https://dl.yuanxing.icu/dl/android/heguang-android-v5.1.36.apk"
+    "https://dl.yuanxing.icu/dl/android/heguang-android-v5.1.37.apk"
   ],
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.36/heguang-android-v5.1.36.apk"
+    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.37/heguang-android-v5.1.37.apk"
   ],
   "deltaPatches": [
     {
       "format": "HGDP1",
-      "fromVersion": "5.1.35",
-      "fromVersionCode": 353,
-      "fromSha256": "1393080368971e7c231680ff84a0beabf5834cc8d39bc721db39f4dee7874a1b",
-      "patchUrl": "https://dl.yuanxing.icu/dl/patches/heguang-android-v5.1.35-to-v5.1.36.hgpatch",
-      "patchSize": 18572283,
-      "patchSha256": "66891d61d96808c6cb7542e795ccf225f1be38fcd8dba03bd64495a2a9447997",
-      "savedPct": 7.98
+      "fromVersion": "5.1.36",
+      "fromVersionCode": 354,
+      "fromSha256": "ad14251f6da6cbb0b33fc73166b286ddd2c52178c6e7b867efdbc08d26e0ee45",
+      "patchUrl": "https://dl.yuanxing.icu/dl/patches/heguang-android-v5.1.36-to-v5.1.37.hgpatch",
+      "patchSize": 17166249,
+      "patchSha256": "36bc79d94b75a8c7eed7247907356d246bca54e4edf490cea836767a616dfa9a",
+      "savedPct": 14.96
     }
   ],
-  "apkFileName": "和光安卓-v5.1.36.APK",
-  "changelog": "1. 全面升级全球高速线路与安全防护：\r\n   - 接入全球加速节点，大幅提升登录、验卡、脚本拉取与安装包下载速度，国内与海外网络均更稳定流畅；\r\n   - 优化全链路网络容错与防干扰能力，减少弱网、切网或地区运营商拦截导致的连接失败问题。\r\n2. 优化旧版本升级体验：\r\n   - 修复低版本弹出升级提示时偶发被输入界面遮挡的问题，确保更新弹窗完整显示、一键直达更新；\r\n   - 优化版本过低时的提示文案与检查更新响应速度，避免误提示异常。\r\n3. 延续原官方签名，支持直接覆盖升级，原有账号与本地数据全部保留。",
-  "apkSize": 20182416,
-  "sha256": "ad14251f6da6cbb0b33fc73166b286ddd2c52178c6e7b867efdbc08d26e0ee45",
-  "generatedAt": "2027-01-02T15:29:29Z",
+  "apkFileName": "和光安卓-v5.1.37.APK",
+  "changelog": "1. 修复高发闪退与新系统兼容问题：\r\n   - 修复部分骁龙 870 等机型（如 Redmi K40S）启动游戏时偶发闪退的问题，运行稳定性大幅提升；\r\n   - 修复 ColorOS 16 / 安卓 16 等系统（如 OPPO K13 Turbo Pro 5G）导入账号文件返回后界面卡住、需切后台再回前台才恢复的问题；\r\n   - 修复部分机型进入游戏时顶部偶发残留上一页半截画面、未及时切出游戏顶栏的问题。\r\n2. 优化账号登录与异常提示体验：\r\n   - 修复账号触发解冻、选服流程时的登录卡死问题，账号失效或异常时的提示更清晰准确；\r\n   - 清理切号残留登录状态，切号更顺滑。\r\n3. 延续原官方签名与全球高速加速线路，支持直接覆盖升级，原有账号与本地数据全部保留。",
+  "apkSize": 20186512,
+  "sha256": "759da3b64092b68f3b1f2333b5809cab90edb863ee7280e109bea5be83f15784",
+  "generatedAt": "2027-01-02T16:40:09Z",
   "iosLatestVersion": "3.4.4",
-  "iosLatestVersionCode": 270,
+  "iosLatestVersionCode": 271,
   "iosFileName": "和光ios-v3.4.4.ipa",
-  "iosGeneratedAt": "2027-01-02T15:29:29Z"
+  "iosGeneratedAt": "2027-01-02T16:40:09Z"
 }

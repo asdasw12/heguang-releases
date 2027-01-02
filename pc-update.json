@@ -1,17 +1,1 @@
-{
-  "latestVersion": "2.1.9",
-  "latestVersionCode": 210,
-  "minVersionCode": 0,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v2.1.9/%E5%92%8C%E5%85%89-pc-v2.1.9.exe",
-  "fileName": "和光-pc-v2.1.9.exe",
-  "changelog": "1. 全面升级全球高速线路与安全防护：\r\n   - 接入全球加速节点，显著提升登录、验卡、脚本加载与更新包下载速度，国内与海外网络均更稳定顺畅；\r\n   - 优化全链路网络容错与防干扰能力，减少弱网、切网或运营商波动导致的连线异常。\r\n2. 优化版本检查与强制升级体验：\r\n   - 升级高速更新清单线路，检查更新与弹出升级提示更快更稳定；\r\n   - 修复经典版与新版界面在弹出强制更新提示时偶发窗口关闭的问题，并在授权页新增一键检查更新入口。\r\n3. 清理多余启动参数，启动更轻快稳健；延续原官方数字签名，支持一键静默覆盖升级，原有账号与设置全部保留。\r\n",
-  "fileSize": 11052424,
-  "sha256": "6c6ece63513b2470b54343b805e93961f9a390e2360052424b3ee5807c916871",
-  "generatedAt": "2027-01-02T15:20:50Z",
-  "cdnDownloadUrls": [
-    "https://dl.yuanxing.icu/dl/pc/heguang-pc-v2.1.9.exe"
-  ],
-  "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.1.9/heguang-pc-v2.1.9.exe"
-  ]
-}
+{   "latestVersion": "2.1.9",   "latestVersionCode": 210,   "minVersionCode": 0,   "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v2.1.9/%E5%92%8C%E5%85%89-pc-v2.1.9.exe",   "fileName": "和光-pc-v2.1.9.exe",   "changelog": "1. 全面升级全球高速线路与安全防护：\r\n   - 接入全球加速节点，显著提升登录、验卡、脚本加载与更新包下载速度，国内与海外网络均更稳定顺畅；\r\n   - 优化全链路网络容错与防干扰能力，减少弱网、切网或运营商波动导致的连线异常。\r\n2. 优化版本检查与强制升级体验：\r\n   - 升级高速更新清单线路，检查更新与弹出升级提示更快更稳定；\r\n   - 修复经典版与新版界面在弹出强制更新提示时偶发窗口关闭的问题，并在授权页新增一键检查更新入口。\r\n3. 清理多余启动参数，启动更轻快稳健；延续原官方数字签名，支持一键静默覆盖升级，原有账号与设置全部保留。\r\n",   "fileSize": 11052424,   "sha256": "6c6ece63513b2470b54343b805e93961f9a390e2360052424b3ee5807c916871",   "generatedAt": "2027-01-02T15:20:50Z",   "cdnDownloadUrls": [     "https://dl.yuanxing.icu/dl/pc/heguang-pc-v2.1.9.exe"   ],   "fallbackDownloadUrls": [     "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.1.9/heguang-pc-v2.1.9.exe"   ],   "deltaPatches": [     {       "format": "HGDP1",       "fromVersion": "2.1.8",       "fromVersionCode": 209,       "fromSha256": "fb33419e8bc4f57126c2ec6a8828e6c6d02f1fb9264b1473fc08512ceea54d2a",       "patchUrl": "https://dl.yuanxing.icu/dl/patches/heguang-pc-v2.1.8-to-v2.1.9.hgpatch",       "patchSize": 7950403,       "patchSha256": "40d67c0341400cd71af01be7c4601fd74b3cd3e212da2c85e352dc5b43016de6",       "savedPct": 28.07     }   ] }

@@ -1,22 +1,33 @@
 {
-  "latestVersion": "5.1.35",
-  "latestVersionCode": 353,
+  "latestVersion": "5.1.36",
+  "latestVersionCode": 354,
   "minVersionCode": 1,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.35/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.35.APK",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.36/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.36.APK",
   "cdnDownloadUrls": [
-    "https://al.yuanxing.icu/dl/android/heguang-android-v5.1.35.apk"
+    "https://dl.yuanxing.icu/dl/android/heguang-android-v5.1.36.apk"
   ],
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.35/heguang-android-v5.1.35.apk"
+    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.36/heguang-android-v5.1.36.apk"
   ],
-  "deltaPatches": [],
-  "apkFileName": "和光安卓-v5.1.35.APK",
-  "changelog": "1. 修复启动阶段偶发误弹「安全状态确认 / 异常恢复（缺少本地授权）」问题：\n   - 底层本地授权读取在 Android Keystore / JNI 或 iOS Keychain 瞬态波动时自动回退进程内已验卡会话，杜绝误判缺失授权；\n   - 后台进游戏票据预热与瞬态网络/服务端抖动不再静默清空本地授权；若本地授权确已失效则直接返回卡密激活页，不再陷在启动页反复重验；\n   - 普通启动资源同步重试页与真实安全拦截页彻底区分文案，避免普通网络波动误显安全确认提示。\n2. 最低支持版本一键直升最新版全链路打通：\n   - 当服务端设置最低版本要求时，所有低于最低版本的客户端（含旧上限卡密或未激活冷装端）均直接弹出最新版强制更新并一键直升最新版，彻底杜绝旧版被拦截后无法升级的死锁。\n3. 延续原官方签名，支持直接无感覆盖升级。",
-  "apkSize": 19625360,
-  "sha256": "1393080368971e7c231680ff84a0beabf5834cc8d39bc721db39f4dee7874a1b",
-  "generatedAt": "2027-01-02T09:53:47Z",
+  "deltaPatches": [
+    {
+      "format": "HGDP1",
+      "fromVersion": "5.1.35",
+      "fromVersionCode": 353,
+      "fromSha256": "1393080368971e7c231680ff84a0beabf5834cc8d39bc721db39f4dee7874a1b",
+      "patchUrl": "https://dl.yuanxing.icu/dl/patches/heguang-android-v5.1.35-to-v5.1.36.hgpatch",
+      "patchSize": 18572283,
+      "patchSha256": "66891d61d96808c6cb7542e795ccf225f1be38fcd8dba03bd64495a2a9447997",
+      "savedPct": 7.98
+    }
+  ],
+  "apkFileName": "和光安卓-v5.1.36.APK",
+  "changelog": "1. 全面升级全球高速线路与安全防护：\r\n   - 接入全球加速节点，大幅提升登录、验卡、脚本拉取与安装包下载速度，国内与海外网络均更稳定流畅；\r\n   - 优化全链路网络容错与防干扰能力，减少弱网、切网或地区运营商拦截导致的连接失败问题。\r\n2. 优化旧版本升级体验：\r\n   - 修复低版本弹出升级提示时偶发被输入界面遮挡的问题，确保更新弹窗完整显示、一键直达更新；\r\n   - 优化版本过低时的提示文案与检查更新响应速度，避免误提示异常。\r\n3. 延续原官方签名，支持直接覆盖升级，原有账号与本地数据全部保留。",
+  "apkSize": 20182416,
+  "sha256": "ad14251f6da6cbb0b33fc73166b286ddd2c52178c6e7b867efdbc08d26e0ee45",
+  "generatedAt": "2027-01-02T15:29:29Z",
   "iosLatestVersion": "3.4.4",
-  "iosLatestVersionCode": 266,
+  "iosLatestVersionCode": 270,
   "iosFileName": "和光ios-v3.4.4.ipa",
-  "iosGeneratedAt": "2027-01-02T03:24:59Z"
+  "iosGeneratedAt": "2027-01-02T15:29:29Z"
 }

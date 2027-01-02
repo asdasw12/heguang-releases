@@ -1,31 +1,31 @@
 {
-  "latestVersion": "5.1.33",
-  "latestVersionCode": 351,
+  "latestVersion": "5.1.34",
+  "latestVersionCode": 352,
   "minVersionCode": 1,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.33/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.33.APK",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.34/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.34.APK",
   "cdnDownloadUrls": [
-    "https://al.yuanxing.icu/dl/android/heguang-android-v5.1.33.apk"
+    "https://al.yuanxing.icu/dl/android/heguang-android-v5.1.34.apk"
   ],
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.33/heguang-android-v5.1.33.apk"
+    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.34/heguang-android-v5.1.34.apk"
   ],
   "deltaPatches": [
     {
       "format": "HGDP1",
-      "fromVersion": "5.1.32",
-      "fromVersionCode": 350,
-      "fromSha256": "ecdd6ccbf820700a66dedea0c591ec58b4489ac51af3b34376dfc770ca8f18e2",
-      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-android-v5.1.32-to-v5.1.33.hgpatch",
-      "patchSize": 17403617,
-      "patchSha256": "cecc2c2a77aaaf99d39701ae59f4db31ba932e8ac1dd9eeb0ee89b2911d8fdbf",
-      "savedPct": 11.21
+      "fromVersion": "5.1.33",
+      "fromVersionCode": 351,
+      "fromSha256": "e186fedb33d1eed6a98c93614413cf99b298672158940a08b22f279249c547a1",
+      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-android-v5.1.33-to-v5.1.34.hgpatch",
+      "patchSize": 17288690,
+      "patchSha256": "9d512b0ca91c349d55a51b83cbcaf4ac2373d7b4934e94409a93e3684db137b6",
+      "savedPct": 13.14
     }
   ],
-  "apkFileName": "和光安卓-v5.1.33.APK",
-  "changelog": "1. 离线任务中心新增「存罐子模式」（囤罐保护 + 客厅自动单罐保满箱）：\n   - 收菜页新增正向主控开关「存罐子模式」，开启后代码级锁死禁止领取盐罐机器人仓库，仅保持机器人定时续跑，彻底杜绝囤货期误领；关闭前增加防误触二次确认弹窗，原有关闭领奖账号自动无损升级保护；\n   - 完美解决每日任务「收获 1 个任意盐罐（+15 活跃点）」冲突：默认采用「客厅自然收（0 金砖）」，自动按自家客厅 → 离线低战好友 → 俱乐部/免费推荐低包量漏斗寻找空铜罐，临时撤下机器人对应单槽、成熟后 0 砖收获并立即显式归还单槽，稳拿 100 活跃满档宝箱；\n   - 支持自由切换「客厅自然收·0砖 / 客厅秒收 / 仅存不收」、优先罐型、寻找范围、临近零点加速兜底与保留金砖底线；日常页实时联动「存罐中」标签与一键直达配置，总控页多号一眼识别「存罐中」状态，巡检自动代收成熟客厅罐并自愈断槽。\n2. 在线详情与稳定性修复：\n   - 安卓单号详情一键补差与盐罐机器人卡片同步接入存罐子模式保护，开启后自动取消「启动前先领取奖励」防误开；\n   - 包含 iOS 冷启动不再自动拉起上次账号修复，确保始终停留在账号中心由玩家自主选择，延续原官方签名支持直接无感覆盖升级。",
-  "apkSize": 19600784,
-  "sha256": "e186fedb33d1eed6a98c93614413cf99b298672158940a08b22f279249c547a1",
-  "generatedAt": "2027-01-02T03:24:59Z",
+  "apkFileName": "和光安卓-v5.1.34.APK",
+  "changelog": "1. 全端任务页升级云端加密热更新通道（`HGWW v1`：Zstd-19 压缩 + AES-256-GCM 加密 + Ed25519 验签）：\n   - Android（含 `:task` 多进程）、iOS 与 PC 三端接入同一套 Rust 安全内核，严格先验签后解密解压，抗降级回滚，磁盘仅保留密文包绝不落明文脚本，进游戏自动释放为 0 字节内存占用；\n   - 后续任务页 UI 与策略调整均可直接云端秒级静默生效，无需反复重装客户端；离线或异常时自动无缝回退内置副本。\n2. 「存罐子模式」UI 全面精修与主题自适应：\n   - 所有组件色值统一跟随软件当前主题配色（和光青、晴空蓝、鸢尾紫、朱砂暖及多套暗夜主题无缝适配）；\n   - 每日盐罐策略、优先罐型与寻找范围升级为紧凑分段选择器，文字清晰不截断；「保留金砖底线」升级为简洁直输数字框（去除多余加减号），输入更顺手。\n3. 延续原官方签名，支持直接无感覆盖升级。",
+  "apkSize": 19903888,
+  "sha256": "7555ff7058405a15e52d5e26d394cb0389e3397d20ac54781d0939a81956b3e4",
+  "generatedAt": "2027-01-02T06:17:01Z",
   "iosLatestVersion": "3.4.4",
   "iosLatestVersionCode": 266,
   "iosFileName": "和光ios-v3.4.4.ipa",

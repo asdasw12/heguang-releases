@@ -1,39 +1,17 @@
 {
-  "latestVersion": "2.1.8",
-  "latestVersionCode": 209,
+  "latestVersion": "2.1.9",
+  "latestVersionCode": 210,
   "minVersionCode": 0,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v2.1.8/%E5%92%8C%E5%85%89-pc-v2.1.8.exe",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v2.1.9/%E5%92%8C%E5%85%89-pc-v2.1.9.exe",
+  "fileName": "和光-pc-v2.1.9.exe",
+  "changelog": "1. 全面升级全球高速线路与安全防护：\r\n   - 接入全球加速节点，显著提升登录、验卡、脚本加载与更新包下载速度，国内与海外网络均更稳定顺畅；\r\n   - 优化全链路网络容错与防干扰能力，减少弱网、切网或运营商波动导致的连线异常。\r\n2. 优化版本检查与强制升级体验：\r\n   - 升级高速更新清单线路，检查更新与弹出升级提示更快更稳定；\r\n   - 修复经典版与新版界面在弹出强制更新提示时偶发窗口关闭的问题，并在授权页新增一键检查更新入口。\r\n3. 清理多余启动参数，启动更轻快稳健；延续原官方数字签名，支持一键静默覆盖升级，原有账号与设置全部保留。\r\n",
+  "fileSize": 11052424,
+  "sha256": "6c6ece63513b2470b54343b805e93961f9a390e2360052424b3ee5807c916871",
+  "generatedAt": "2027-01-02T15:20:50Z",
   "cdnDownloadUrls": [
-    "https://al.yuanxing.icu/dl/pc/heguang-pc-v2.1.8.exe"
+    "https://dl.yuanxing.icu/dl/pc/heguang-pc-v2.1.9.exe"
   ],
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.1.8/heguang-pc-v2.1.8.exe"
-  ],
-  "deltaPatches": [
-    {
-      "format": "HGDP1",
-      "fromVersion": "2.1.7",
-      "fromVersionCode": 208,
-      "fromSha256": "8f60b9ba9e5491163248964caeee1c5bdfe432f91698da669bf34c7ecbd58beb",
-      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-pc-v2.1.7-to-v2.1.8.hgpatch",
-      "patchSize": 6633868,
-      "patchSha256": "40f8372b1b0c93ebad77558b60a9fea794c6cd3f8c5863d9e72dae5156980577",
-      "savedPct": 40.02
-    },
-    {
-      "format": "HGDP1",
-      "fromVersion": "2.1.6",
-      "fromVersionCode": 207,
-      "fromSha256": "6d556c6784f5b557bb2926bf680f7813987d290e343cd2f1395c43af1b486d5b",
-      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-pc-v2.1.6-to-v2.1.8.hgpatch",
-      "patchSize": 6581457,
-      "patchSha256": "1a617083b5f8eff6392efce200b25fc3c605dff973f6d2dc586da98655f9693d",
-      "savedPct": 40.49
-    }
-  ],
-  "fileName": "和光-pc-v2.1.8.exe",
-  "changelog": "1. 根治部分电脑「同一个账号关掉重开卡加载、需重启和光或清缓存」问题：\n   - 对齐本机 HTTP Keep-Alive 服务端保活（30s > 客户端 15s）并加固 WSAPoll 停泊唤醒，消除连接复用半开卡死；\n   - 修复 WebView2 关窗前 `about:blank` 导航与本地缓存写入竞态、保留共享静态脚本 CORS 响应头，并在引擎缓存异常时自动单次带参自愈刷新，无需手动清缓存；\n   - 新增本机环回与 `127.0.0.2~5` 贴图分片代理绕过白名单，修复云端 `main.js` 误把 `workerPoolSize=0` 回落为 6 个 Worker 覆写纹理加载器及 `CacheDownloader` 空引用问题，同时增强纹理请求失败自动回退与清单缓存完整结构校验；\n   - 加固空闲预加载窗口接管校验、经典版皮肤单调代际号防乱序及 8 秒接管超时自动重载兜底。\n2. 最低支持版本一键直升最新版：\n   - 接入服务端 PC 渠道最低支持版本策略；当低于最低版本要求或命中版本过低拦截时，自动弹出强制更新并一键静默覆盖升级至最新版本。\n3. 延续原官方数字签名，支持一键覆盖升级。",
-  "fileSize": 11059816,
-  "sha256": "fb33419e8bc4f57126c2ec6a8828e6c6d02f1fb9264b1473fc08512ceea54d2a",
-  "generatedAt": "2027-01-02T09:48:19Z"
+    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.1.9/heguang-pc-v2.1.9.exe"
+  ]
 }

@@ -1,31 +1,20 @@
 {
-  "latestVersion": "5.1.34",
-  "latestVersionCode": 352,
+  "latestVersion": "5.1.35",
+  "latestVersionCode": 353,
   "minVersionCode": 1,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.34/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.34.APK",
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-update/releases/download/v5.1.35/%E5%92%8C%E5%85%89%E5%AE%89%E5%8D%93-v5.1.35.APK",
   "cdnDownloadUrls": [
-    "https://al.yuanxing.icu/dl/android/heguang-android-v5.1.34.apk"
+    "https://al.yuanxing.icu/dl/android/heguang-android-v5.1.35.apk"
   ],
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.34/heguang-android-v5.1.34.apk"
+    "https://github.com/asdasw12/heguang-releases/releases/download/android-v5.1.35/heguang-android-v5.1.35.apk"
   ],
-  "deltaPatches": [
-    {
-      "format": "HGDP1",
-      "fromVersion": "5.1.33",
-      "fromVersionCode": 351,
-      "fromSha256": "e186fedb33d1eed6a98c93614413cf99b298672158940a08b22f279249c547a1",
-      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-android-v5.1.33-to-v5.1.34.hgpatch",
-      "patchSize": 17288690,
-      "patchSha256": "9d512b0ca91c349d55a51b83cbcaf4ac2373d7b4934e94409a93e3684db137b6",
-      "savedPct": 13.14
-    }
-  ],
-  "apkFileName": "和光安卓-v5.1.34.APK",
-  "changelog": "1. 全端任务页升级云端加密热更新通道（`HGWW v1`：Zstd-19 压缩 + AES-256-GCM 加密 + Ed25519 验签）：\n   - Android（含 `:task` 多进程）、iOS 与 PC 三端接入同一套 Rust 安全内核，严格先验签后解密解压，抗降级回滚，磁盘仅保留密文包绝不落明文脚本，进游戏自动释放为 0 字节内存占用；\n   - 后续任务页 UI 与策略调整均可直接云端秒级静默生效，无需反复重装客户端；离线或异常时自动无缝回退内置副本。\n2. 「存罐子模式」UI 全面精修与主题自适应：\n   - 所有组件色值统一跟随软件当前主题配色（和光青、晴空蓝、鸢尾紫、朱砂暖及多套暗夜主题无缝适配）；\n   - 每日盐罐策略、优先罐型与寻找范围升级为紧凑分段选择器，文字清晰不截断；「保留金砖底线」升级为简洁直输数字框（去除多余加减号），输入更顺手。\n3. 延续原官方签名，支持直接无感覆盖升级。",
-  "apkSize": 19903888,
-  "sha256": "7555ff7058405a15e52d5e26d394cb0389e3397d20ac54781d0939a81956b3e4",
-  "generatedAt": "2027-01-02T06:17:01Z",
+  "deltaPatches": [],
+  "apkFileName": "和光安卓-v5.1.35.APK",
+  "changelog": "1. 修复启动阶段偶发误弹「安全状态确认 / 异常恢复（缺少本地授权）」问题：\n   - 底层本地授权读取在 Android Keystore / JNI 或 iOS Keychain 瞬态波动时自动回退进程内已验卡会话，杜绝误判缺失授权；\n   - 后台进游戏票据预热与瞬态网络/服务端抖动不再静默清空本地授权；若本地授权确已失效则直接返回卡密激活页，不再陷在启动页反复重验；\n   - 普通启动资源同步重试页与真实安全拦截页彻底区分文案，避免普通网络波动误显安全确认提示。\n2. 最低支持版本一键直升最新版全链路打通：\n   - 当服务端设置最低版本要求时，所有低于最低版本的客户端（含旧上限卡密或未激活冷装端）均直接弹出最新版强制更新并一键直升最新版，彻底杜绝旧版被拦截后无法升级的死锁。\n3. 延续原官方签名，支持直接无感覆盖升级。",
+  "apkSize": 19625360,
+  "sha256": "1393080368971e7c231680ff84a0beabf5834cc8d39bc721db39f4dee7874a1b",
+  "generatedAt": "2027-01-02T09:53:47Z",
   "iosLatestVersion": "3.4.4",
   "iosLatestVersionCode": 266,
   "iosFileName": "和光ios-v3.4.4.ipa",

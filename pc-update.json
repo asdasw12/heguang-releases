@@ -1,39 +1,39 @@
 {
-  "latestVersion": "2.1.5",
-  "latestVersionCode": 206,
-  "minVersionCode": 1,
-  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v2.1.5/%E5%92%8C%E5%85%89-pc-v2.1.5.exe",
+  "latestVersion": "2.1.6",
+  "latestVersionCode": 207,
+  "minVersionCode": 0,
+  "downloadUrl": "https://gitee.com/zhu-daoyuan/heguang-pc-installation/releases/download/desk-v2.1.6/%E5%92%8C%E5%85%89-pc-v2.1.6.exe",
   "cdnDownloadUrls": [
-    "https://al.yuanxing.icu/dl/pc/heguang-pc-v2.1.5.exe"
+    "https://al.yuanxing.icu/dl/pc/heguang-pc-v2.1.6.exe"
   ],
   "fallbackDownloadUrls": [
-    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.1.5/heguang-pc-v2.1.5.exe"
+    "https://github.com/asdasw12/heguang-releases/releases/download/pc-v2.1.6/heguang-pc-v2.1.6.exe"
   ],
   "deltaPatches": [
+    {
+      "format": "HGDP1",
+      "fromVersion": "2.1.5",
+      "fromVersionCode": 206,
+      "fromSha256": "ef47879647470f018c7f5158f4cfd1afab62408f31cd82e42c84d614354f2698",
+      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-pc-v2.1.5-to-v2.1.6.hgpatch",
+      "patchSize": 6579345,
+      "patchSha256": "5130ebdec407771e069a76d23102207b0d1bda7a1a6dcebce518feeebc681c54",
+      "savedPct": 40.3
+    },
     {
       "format": "HGDP1",
       "fromVersion": "2.1.4",
       "fromVersionCode": 205,
       "fromSha256": "fc894f9246f1db9fc19ca732f5241cd2098cef5a593e94a45f0666389f3fef36",
-      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-pc-v2.1.4-to-v2.1.5.hgpatch",
-      "patchSize": 6622349,
-      "patchSha256": "1124e9647f1dff409d60f8ed777a86a227f31df268e81d0dd437c9f9bd37e3ae",
-      "savedPct": 39.84
-    },
-    {
-      "format": "HGDP1",
-      "fromVersion": "2.1.3",
-      "fromVersionCode": 204,
-      "fromSha256": "841583fcccba34679e99e3a6bbcf34fc152f2773e54050adbfc0f6e47c32138a",
-      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-pc-v2.1.3-to-v2.1.5.hgpatch",
-      "patchSize": 6599702,
-      "patchSha256": "c043007d1e6494efa8dba5d006346bc70ecdbd422fc2d0ae001bd3de7145db5f",
-      "savedPct": 40.05
+      "patchUrl": "https://al.yuanxing.icu/dl/patches/heguang-pc-v2.1.4-to-v2.1.6.hgpatch",
+      "patchSize": 6626679,
+      "patchSha256": "7cf8f427b9b025c72ac35401f430031a5cf33282e98fe111a62c7ca4ac8834e9",
+      "savedPct": 39.87
     }
   ],
-  "fileName": "和光-pc-v2.1.5.exe",
-  "changelog": "1. 应用宝扫码登录全面修复与极速出码：\n   - 同步接入最新应用宝双轨并行拉码与常驻在线订阅架构，打开即秒出二维码，彻底根除「获取二维码」长时间卡住及扫码确认后触发 `-105` 登录风险拦截的问题；\n   - 新增官方动态容灾通道与按会话原子换票机制，前端补齐 15 秒拉码超时保护与异常终态自动停止轮询，重授权自动复用原设备标识，大幅提升扫码成功率与续期稳定性。\n2. 账号稳定性与核心体验延续：\n   - 完整保留 v2.1.4 的账号列表显示、导入刷新、重启防丢号修复与全链路鉴权优化；\n   - 延续原官方数字签名，支持一键增量覆盖升级。",
-  "fileSize": 11008296,
-  "sha256": "ef47879647470f018c7f5158f4cfd1afab62408f31cd82e42c84d614354f2698",
-  "generatedAt": "2026-12-31T14:34:35Z"
+  "fileName": "和光-pc-v2.1.6.exe",
+  "changelog": "1. 离线任务中心与本地日常全面新增「存罐子模式」：\n   - 离线面板同步升级「存罐子模式」主控卡片与三页联动（收菜页策略面板、日常页「存罐中」直达、总控页多号「存罐中」微标、关闭防误触二次确认），开启后绝不领取盐罐机器人仓库，改由客厅自动单罐收获稳拿每日 100 活跃满档宝箱；\n   - PC 本地日常任务同步新增「盐罐存罐子模式」与「存罐客厅金砖秒收」选项，自动采用低包量纯协议寻找空罐、单槽无损避让并自动归还机器人，全程不触碰机器人仓库。\n2. 体验与升级说明：\n   - 完整保留 v2.1.5 应用宝极速双轨扫码与账号稳定性修复；\n   - 延续原官方数字签名，支持一键覆盖升级。",
+  "fileSize": 11021064,
+  "sha256": "6d556c6784f5b557bb2926bf680f7813987d290e343cd2f1395c43af1b486d5b",
+  "generatedAt": "2027-01-02T03:11:23Z"
 }
